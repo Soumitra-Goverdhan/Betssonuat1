@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>isCurrent__c</fullName>
+    <externalId>false</externalId>
+    <formula>text(YEAR(today())) &amp; IF(MONTH(today()) &gt;9, &quot;&quot;, &quot;0&quot;) &amp; text(MONTH(today())) =  year_Month__c</formula>
+    <label>isCurrent</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

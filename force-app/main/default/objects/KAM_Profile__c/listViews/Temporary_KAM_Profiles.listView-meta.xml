@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Temporary_KAM_Profiles</fullName>
+    <columns>NAME</columns>
+    <columns>Active__c</columns>
+    <columns>Start_Date__c</columns>
+    <columns>End_Date__c</columns>
+    <columns>KAM__c</columns>
+    <columns>Parent_KAM_Profile__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>KAM_Profile__c.KAM_Replacement</value>
+    </filters>
+    <label>Temporary KAM Profiles</label>
+</ListView>

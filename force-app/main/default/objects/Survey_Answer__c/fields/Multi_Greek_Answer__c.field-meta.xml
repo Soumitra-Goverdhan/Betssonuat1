@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Multi_Greek_Answer__c</fullName>
+    <externalId>false</externalId>
+    <label>Multi Greek Answer</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bonus</fullName>
+                <default>false</default>
+                <label>Bonus</label>
+            </value>
+            <value>
+                <fullName>Free Bet</fullName>
+                <default>false</default>
+                <label>Free Bet</label>
+            </value>
+            <value>
+                <fullName>Free Spins</fullName>
+                <default>false</default>
+                <label>Free Spins</label>
+            </value>
+            <value>
+                <fullName>Bonus κατάθεσης</fullName>
+                <default>false</default>
+                <label>Bonus κατάθεσης</label>
+            </value>
+            <value>
+                <fullName>Τουρνουά (Πίνακες κατάταξης με έπαθλα υψηλής αξίας)</fullName>
+                <default>false</default>
+                <label>Τουρνουά (Πίνακες κατάταξης με έπαθλα υψηλής αξίας)</label>
+            </value>
+            <value>
+                <fullName>% Προσφορές επιστροφής μετρητών</fullName>
+                <default>false</default>
+                <label>% Προσφορές επιστροφής μετρητών</label>
+            </value>
+            <value>
+                <fullName>Πρόσβαση σε νέα παιχνίδια πριν την επίσημη κυκλοφορία</fullName>
+                <default>false</default>
+                <label>Πρόσβαση σε νέα παιχνίδια πριν την επίσημη κυκλοφορία</label>
+            </value>
+            <value>
+                <fullName>Τελευταίας τεχνολογίας συσκευές &amp; ηλεκτρονικά</fullName>
+                <default>false</default>
+                <label>Τελευταίας τεχνολογίας συσκευές &amp; ηλεκτρονικά</label>
+            </value>
+            <value>
+                <fullName>Προϊόντα πολυτελών επωνυμιών</fullName>
+                <default>false</default>
+                <label>Προϊόντα πολυτελών επωνυμιών</label>
+            </value>
+            <value>
+                <fullName>Δωροεπιταγές (Amazon, εστιατόρια υψηλής γαστρονομίας, σπα)</fullName>
+                <default>false</default>
+                <label>Δωροεπιταγές (Amazon, εστιατόρια υψηλής γαστρονομίας, σπα)</label>
+            </value>
+            <value>
+                <fullName>Άμεση και αποτελεσματική εξυπηρέτηση</fullName>
+                <default>false</default>
+                <label>Άμεση και αποτελεσματική εξυπηρέτηση</label>
+            </value>
+            <value>
+                <fullName>Γρήγορες καταθέσεις/αναλήψεις</fullName>
+                <default>false</default>
+                <label>Γρήγορες καταθέσεις/αναλήψεις</label>
+            </value>
+            <value>
+                <fullName>Εξατομικευμένες ανταμοιβές &amp; προσφορές</fullName>
+                <default>false</default>
+                <label>Εξατομικευμένες ανταμοιβές &amp; προσφορές</label>
+            </value>
+            <value>
+                <fullName>Προσκλήσεις σε εκδηλώσεις</fullName>
+                <default>false</default>
+                <label>Προσκλήσεις σε εκδηλώσεις</label>
+            </value>
+            <value>
+                <fullName>Προσωποποιημένη υποστήριξη λογαριασμού</fullName>
+                <default>false</default>
+                <label>Προσωποποιημένη υποστήριξη λογαριασμού</label>
+            </value>
+            <value>
+                <fullName>Περιστασιακά Δώρα</fullName>
+                <default>false</default>
+                <label>Περιστασιακά Δώρα</label>
+            </value>
+            <value>
+                <fullName>Τηλεφωνική κλήση</fullName>
+                <default>false</default>
+                <label>Τηλεφωνική κλήση</label>
+            </value>
+            <value>
+                <fullName>Email</fullName>
+                <default>false</default>
+                <label>Email</label>
+            </value>
+            <value>
+                <fullName>SMS/Μήνυμα</fullName>
+                <default>false</default>
+                <label>SMS/Μήνυμα</label>
+            </value>
+            <value>
+                <fullName>Εφαρμογές μηνυμάτων</fullName>
+                <default>false</default>
+                <label>Εφαρμογές μηνυμάτων</label>
+            </value>
+            <value>
+                <fullName>0 – 25%</fullName>
+                <default>false</default>
+                <label>0 – 25%</label>
+            </value>
+            <value>
+                <fullName>25 – 50%</fullName>
+                <default>false</default>
+                <label>25 – 50%</label>
+            </value>
+            <value>
+                <fullName>50 – 75%</fullName>
+                <default>false</default>
+                <label>50 – 75%</label>
+            </value>
+            <value>
+                <fullName>75 - 100%</fullName>
+                <default>false</default>
+                <label>75 - 100%</label>
+            </value>
+            <value>
+                <fullName>Ταχύτητα και μέθοδοι κατάθεσης/ανάληψης</fullName>
+                <default>false</default>
+                <label>Ταχύτητα και μέθοδοι κατάθεσης/ανάληψης</label>
+            </value>
+            <value>
+                <fullName>Ποιότητα και ταχύτητα εξυπηρέτησης πελατών</fullName>
+                <default>false</default>
+                <label>Ποιότητα και ταχύτητα εξυπηρέτησης πελατών</label>
+            </value>
+            <value>
+                <fullName>Ανταμοιβές &amp; προσφορές</fullName>
+                <default>false</default>
+                <label>Ανταμοιβές &amp; προσφορές</label>
+            </value>
+            <value>
+                <fullName>Αποκλειστικά οφέλη όπως εκδηλώσεις &amp; δώρα</fullName>
+                <default>false</default>
+                <label>Αποκλειστικά οφέλη όπως εκδηλώσεις &amp; δώρα</label>
+            </value>
+            <value>
+                <fullName>Εύρος και ποιότητα παιχνιδιών / αγορών</fullName>
+                <default>false</default>
+                <label>Εύρος και ποιότητα παιχνιδιών / αγορών</label>
+            </value>
+            <value>
+                <fullName>Συναυλίες</fullName>
+                <default>false</default>
+                <label>Συναυλίες</label>
+            </value>
+            <value>
+                <fullName>Ποδόσφαιρο</fullName>
+                <default>false</default>
+                <label>Ποδόσφαιρο</label>
+            </value>
+            <value>
+                <fullName>Τένις</fullName>
+                <default>false</default>
+                <label>Τένις</label>
+            </value>
+            <value>
+                <fullName>Μπάσκετ</fullName>
+                <default>false</default>
+                <label>Μπάσκετ</label>
+            </value>
+            <value>
+                <fullName>Χόκεϊ επί πάγου</fullName>
+                <default>false</default>
+                <label>Χόκεϊ επί πάγου</label>
+            </value>
+            <value>
+                <fullName>Formula 1 Grand Prix</fullName>
+                <default>false</default>
+                <label>Formula 1 Grand Prix</label>
+            </value>
+            <value>
+                <fullName>Εκδηλώσεις υψηλής γαστρονομίας</fullName>
+                <default>false</default>
+                <label>Εκδηλώσεις υψηλής γαστρονομίας</label>
+            </value>
+            <value>
+                <fullName>Θέατρο ή VIP εμπειρίες θεαμάτων (π.χ. Cirque du Soleil)</fullName>
+                <default>false</default>
+                <label>Θέατρο ή VIP εμπειρίες θεαμάτων (π.χ. Cirque du Soleil)</label>
+            </value>
+            <value>
+                <fullName>Ταξίδια και εκδηλώσεις φιλοξενίας (π.χ. Ταξίδια σε σπα, ταξίδια Σαββατοκύριακου, αστικές αποδράσεις)</fullName>
+                <default>false</default>
+                <label>Ταξίδια και εκδηλώσεις φιλοξενίας (π.χ. Ταξίδια σε σπα, ταξίδια Σαββατοκύριακου, αστικές αποδράσεις)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

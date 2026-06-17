@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>EmailToActivity</fullName>
+        <default>false</default>
+        <label>EmailToActivity</label>
+    </customValue>
+    <customValue>
+        <fullName>MarketingEmail</fullName>
+        <default>false</default>
+        <label>MarketingEmail</label>
+    </customValue>
+    <customValue>
+        <fullName>MarketingSMS</fullName>
+        <default>false</default>
+        <label>MarketingSMS</label>
+    </customValue>
+    <customValue>
+        <fullName>Log a Call</fullName>
+        <default>false</default>
+        <label>Log a Call</label>
+    </customValue>
+    <customValue>
+        <fullName>CommunicationToActivity</fullName>
+        <default>false</default>
+        <label>CommunicationToActivity</label>
+    </customValue>
+    <customValue>
+        <fullName>Mass Email</fullName>
+        <default>false</default>
+        <label>Mass Email</label>
+    </customValue>
+    <masterLabel>Source Name</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

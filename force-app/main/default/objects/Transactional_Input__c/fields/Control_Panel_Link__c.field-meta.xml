@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Control_Panel_Link__c</fullName>
+    <externalId>false</externalId>
+    <formula>HYPERLINK(&quot;https://controlpanel2.betssonbusiness.com/&quot;&amp;IF( Brand__r.Customer_Handling_Version__c = 2, 
+&quot;Customer/&quot; &amp; Brand__r.Name &amp; &quot;/Customer#/customer-search/&quot; &amp; Customer_GUID__c, 
+
+&quot;Legacy/&quot; &amp; Brand__r.Name &amp; &quot;/iframe/CustomerSearch?query=&quot; &amp; Customer_GUID__c 
+), 
+Customer_GUID__c )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Control Panel Link</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

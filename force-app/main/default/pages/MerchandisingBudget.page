@@ -1,0 +1,55 @@
+<apex:page standardController="Budget__c" extensions="MerchandisingBudgetExtension">
+    <apex:pageBlock title="Merchandising Budget" id="main">
+        <b>Manager <i>{!$User.FirstName}</i></b>
+        <br/>
+        <apex:form style="font-size:12px !important;" >
+            <apex:commandButton value="Reset My Team's Budget" action="{!resetAll}" rerender="main" style="float:right"/>
+            <apex:commandButton value="Update Allocated Budget" action="{!updateAll}" rendered="{!budgetList.size > 0}" rerender="main" style="float:right"/> 
+            <br/><br/>
+            <div style="color:red; float:right;">{!errormsg}</div>
+
+            <br/>
+            <br/>
+            <br/>
+            <apex:outputPanel id="field" rendered="{!budgetList.size > 0}">
+                <apex:pageBlockTable value="{!budgetList}" var="budget" style="border: 0px;">
+                    <apex:column headerValue="KAM Name" value="{!budget.Key_Account_Manager__r.Name}" style="border: 0px;"/>
+                    <apex:column headerValue="Country" value="{!budget.Key_Account_Manager__r.Country}" style="border: 0px;">                        
+                        <apex:facet name="footer"><br/><br/><b>Totals</b></apex:facet>
+                    </apex:column>
+                    <apex:column headerValue="Remaining" value="{!budget.Remaining__c}" style="border: 0px;">
+                        <apex:facet name="footer"><br/><br/>€{!totalRemaining}</apex:facet>
+                    </apex:column>
+                    <apex:column headerValue="Used" value="{!budget.Used__c}" style="border: 0px;">
+                        <apex:facet name="footer"><br/><br/>€{!totalUsed}</apex:facet>
+                    </apex:column>
+                    <apex:column headerValue="Total" value="{!budget.Total__c}" style="border: 0px;">
+                        <apex:facet name="footer"><br/><br/>€{!totalTotal}</apex:facet>
+                    </apex:column>
+                    <apex:column headerValue="Allocated" style="border: 0px;">                        
+                        <apex:inputField styleClass="" value="{!budget.Allocated__c}"/>
+                        <apex:facet name="footer"><br/><br/>€{!totalAllocated}</apex:facet>
+                    </apex:column> 
+                    <apex:column style="border: 0px;">
+                        <apex:commandButton value="Commit" action="{!updateBudget}" rerender="field">
+                            <apex:param name="id" value="{!budget.Id}" assignTo="{!id}"/>
+                        </apex:commandButton>                   
+                    </apex:column>
+                    <apex:column style="border: 0px;">                        
+                        <apex:commandButton value="View" action="{!viewBudget}" rerender="field">
+                            <apex:param name="id" value="{!budget.Id}" assignTo="{!id}" />
+                            <apex:param name="kam" value="{!budget.Key_Account_Manager__r.Id}" assignTo="{!kam}" />
+                        </apex:commandButton>                                               
+                    </apex:column>                    
+                </apex:pageBlockTable>          
+            </apex:outputPanel>
+            <apex:outputPanel rendered="{!budgetList.size == 0}">
+                <b style="padding: 450px; color:#A9A9A9;">No budgets to show! Click "Reset My Team's Budget" to create new ones for each KAM.</b>
+                <br/>
+                <br/>
+                <br/>
+            </apex:outputPanel>            
+        </apex:form> 
+    </apex:pageBlock>
+    
+</apex:page>

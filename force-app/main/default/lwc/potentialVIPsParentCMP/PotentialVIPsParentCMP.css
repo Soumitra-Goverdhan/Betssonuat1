@@ -1,0 +1,7 @@
+.slds-modal__container{
+    width:80%;
+}
+.field-label {
+    font-weight: bold;
+    margin-right: 10px;
+}

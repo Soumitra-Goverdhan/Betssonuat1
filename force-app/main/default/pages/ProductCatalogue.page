@@ -1,0 +1,86 @@
+<apex:page standardController="Cart__c"  extensions="cartExtension,cart" docType="html-5.0"><!-- lightningStylesheets="true"-->
+    <head>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"/>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.0/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+        <style> td label{font-weight:normal !important; font-size:12px;} input[type=checkbox]{margin: 4px 6px 0 !important; }hr {margin-top: 10px;margin-bottom: 10px;}</style>
+    </head>
+    <apex:pageBlock title="Product Catalogue" tabStyle="cart__C">
+        <apex:pageblocksection >
+            <apex:pageBlockSectionItem >
+                <table >
+                    <tr><td style="text-align:left; font-weight:bold;">KAM Name: </td><td style="text-align:left;">{!c.KAM__r.name}</td></tr>
+                    <tr><td style="text-align:left; font-weight:bold;">Customer Name: </td><td style="text-align:left;">{!c.customer__r.Name}</td></tr>
+                    <tr><td style="text-align:left; font-weight:bold;">Shipping Address: </td><td style="text-align:left;">{!c.Shipping_Address__c}</td></tr>
+                </table>
+            </apex:pageBlockSectionItem>
+            <apex:pageBlockSectionItem >
+                <apex:outputpanel id="total">
+                    <table align="right">
+                    <tr><td style="text-align:right; font-weight:bold;">Available Budget: &nbsp;&nbsp;&nbsp;&nbsp;</td>
+                        <td style="text-align:right;">
+                            <apex:outputText value="{0, number, ###,##0.00}" id="availablebudget" >
+                                €<apex:param value="{!budgetAvail}"/>
+                            </apex:outputText>
+                        </td></tr>
+                    <tr><td style="text-align:right; font-weight:bold;">Total: &nbsp;&nbsp;&nbsp;&nbsp;</td>
+                        <td style="text-align:right;">
+                            <apex:outputText value="{0, number, ###,##0.00}" id="totalamount" >
+                                €<apex:param value="{!totalPrice}"/>
+                            </apex:outputText>
+                        </td></tr>
+               		 </table>
+                    <br/><br/>
+                    <apex:form ><apex:commandButton action="/apex/cartitems?Id={!c.Id}" disabled="{!budget==null}" value="Go to Cart" id="cart" style="float:right;"/> </apex:form>
+                    <div style="color:red;">{!errormsg}</div>
+                </apex:outputpanel>
+            </apex:pageBlockSectionItem>
+            
+        </apex:pageblocksection><hr/>
+        <apex:pageBlockSection >
+            <apex:pageblocksectionitem datastyle="width:10%">
+                <apex:form id="form"> 
+                    <b>Filter By:</b><hr/>
+                    <b>Brands:</b>
+                    <div style="border: 1px solid grey; height:200px; overflow:scroll;">
+                        <apex:selectCheckboxes style="padding:20px;margin-right:20px;" id="filterBrand"  value="{!brandValues}" layout="pageDirection">
+                            <apex:selectOptions value="{!brandValueList}" />
+                        </apex:selectCheckboxes>
+                    </div>
+                    <br/>
+                    <b>Countries:</b>
+                    <div style="border: 1px solid grey; height:200px; overflow:scroll;">
+                        <apex:selectCheckboxes style="font-weight:100 !important;" id="filterCountry"  value="{!countryValues}" layout="pageDirection">
+                            <apex:selectOptions value="{!countryValueList}" />
+                        </apex:selectCheckboxes><br/> 
+                    </div>
+                    <br/>
+                    <apex:commandButton action="{!filter}" value="Apply Filters"/>
+                </apex:form>
+            </apex:pageblocksectionitem>
+            <apex:pageblocksectionitem id="itemlist" datastyle="width:90%">
+                <apex:pageBlockSection columns="3" >
+                    <apex:repeat value="{!activeItems}" var="it" id="theRepeat">
+                        <apex:pageBlockSectionItem >
+                            <apex:outputPanel id="abc">
+                                <div class="well" style="text-align: center;">                               
+                                    <img style="width:150px;height:150px;" src="/servlet/servlet.FileDownload?file={!it.image__c}"/>
+                                    <div  >
+                                        <b>Model No.:</b> {!it.Model_Number__c} <br/>
+                                        <b>Price: </b> €{!it.price__c} <br/> <br/>
+                                        <apex:form id="cart" >
+                                            <apex:commandButton value="Add to Cart" action="{!addtocart}" rerender="cart,total">
+                                                <apex:param name="sit" value="{!it.id}" assignTo="{!sit}"/>
+                                            </apex:commandButton>
+                                        </apex:form> 
+                                    </div>
+                                </div>
+                            </apex:outputPanel>
+                        </apex:pageBlockSectionItem>
+                    </apex:repeat>
+                </apex:pageBlockSection>
+            </apex:pageblocksectionitem>
+        </apex:pageBlockSection>
+    </apex:pageBlock>
+    
+</apex:page>

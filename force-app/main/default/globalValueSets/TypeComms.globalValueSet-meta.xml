@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Controllable</fullName>
+        <default>false</default>
+        <label>Controllable</label>
+    </customValue>
+    <customValue>
+        <fullName>Not Controllable</fullName>
+        <default>false</default>
+        <label>Not Controllable</label>
+    </customValue>
+    <customValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </customValue>
+    <masterLabel>TypeComms</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

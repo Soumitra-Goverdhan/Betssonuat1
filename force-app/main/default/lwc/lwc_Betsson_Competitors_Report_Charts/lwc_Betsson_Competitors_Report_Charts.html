@@ -1,0 +1,71 @@
+<template>
+    <lightning-card title="Report-Chart" icon-name="standard:search">
+        <!-- Date Filters -->
+        <div class="slds-grid slds-gutters slds-p-horizontal_medium slds-p-top_medium" slot="actions">
+            <div class="slds-col">
+                <lightning-record-picker label="Search KAM Profiles" variant="label-hidden" minimum-input-length="2" filter={recordPickerfilter} matching-info={matchingInfo} display-info={displayInfo} placeholder="Select a KAM Profile" object-api-name="KAM_Profile__c" onchange={handleRecordSelect}>
+                </lightning-record-picker>
+            </div>
+            <div class="slds-col">
+                <lightning-input type="date" label="From Date" variant="label-hidden" value={fromDate} onchange={handleFromDate} min="2023-01-01" max="2025-12-31">
+                </lightning-input>
+            </div>
+            <div class="slds-col">
+                <lightning-input type="date" label="To Date" variant="label-hidden" value={toDate} onchange={handleToDate} min="2023-01-01" max="2025-12-31">
+                </lightning-input>
+            </div>
+            <div class="slds-col">
+                <lightning-combobox name="dateFieldSelector" label="Select Date Field to Filter" placeholder="Select a Date Field" variant="label-hidden" value={SelectedDateField} options={dateFieldOptions} onchange={handleDateFieldChange}>   
+                </lightning-combobox>
+            </div>
+        </div>
+            
+   
+
+    <!-- Display Pills for All Selected Profiles -->
+    <template if:true={selectedProfiles}>
+        <div class="pills-box  slds-m-top_medium ">
+            <template for:each={selectedProfiles} for:item="profile">
+                <lightning-pill
+                    key={profile.Id}
+                    label={profile.KAM_Name__c}
+                    onremove={handleRemove}
+                    data-id={profile.Id}>
+                </lightning-pill>
+            </template>
+        </div>
+        
+    </template>
+
+        <!-- Chart Container -->
+         <template if:true={showChart}>
+
+        <div class="slds-p-around_medium chart-container">
+            <canvas class="chart"></canvas>
+        </div>
+        <div class="slds-p-around_medium">
+                <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                    <thead>
+                        <tr>
+                            <th>Label</th>
+                            <template for:each={uniqueChartLabels} for:item="label">
+                                <th key={label}>{label}</th>
+                            </template>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <template for:each={filteredChartDatasets} for:item="ds">
+                            <tr key={ds.label}>
+                                <td>{ds.label}</td>
+                                <template for:each={ds.data} for:item="value">
+                                    <td key={value}>{value}</td>
+                                </template>
+                            </tr>
+                        </template>
+                    </tbody>
+                </table>
+            </div>
+
+        </template>
+    </lightning-card>
+</template>

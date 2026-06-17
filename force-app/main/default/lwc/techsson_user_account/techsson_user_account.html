@@ -1,0 +1,72 @@
+<template>
+    <lightning-card  variant="Narrow">
+        <div slot="footer">
+            <template if:true={contactFound}>   
+                <template if:false={contactInSync}>                
+                    <div class="slds-text-color_error">
+                        <lightning-dynamic-icon class="slds-var-p-around_medium lgc-bg" type="trend" option="down"> </lightning-dynamic-icon> 
+                        <b>Contact Information is out of sync with source !!. Update </b>
+                        <lightning-button-icon-stateful class="slds-var-p-around_medium lgc-bg" icon-name="utility:record_update" selected={updateState} onclick={contactUpdate} alternative-text="Update"></lightning-button-icon-stateful> 
+                    </div>              
+                </template>
+                <template if:true={contactInSync}>                
+                    <div class="slds-text-color_success">
+                        <lightning-dynamic-icon class="slds-var-p-around_medium lgc-bg" type="trend" option="up"> </lightning-dynamic-icon> 
+                        <b>Contact Information is in sync with source !!. </b>
+                    </div>              
+                </template>
+            </template>
+        </div> 
+        <div class="slds-var-p-around_medium lgc-bg">        
+            <template if:true={showSpinner}>
+                <lightning-spinner variant="brand" size="small" alternative-text="Loading"></lightning-spinner>
+            </template>
+            <template if:true={hasError}>              
+                <div class="slds-text-color_error slds-var-p-horizontal_small"><lightning-icon class="slds-var-p-horizontal_small" icon-name="utility:warning" size="small" alternative-text="Warning!" variant="warning" title="warning variant"></lightning-icon><b>Contact has not been found or Integration is down !!.</b></div>
+            </template>
+            <template if:true={contactFound}>  
+                
+                <div class="slds-grid slds-wrap">
+                    <div class="slds-col slds-size_6-of-12">
+                        <template for:each={userAccount.categoryAttributes} for:item="catAttributes"> 
+                            <template if:true={catAttributes.isLeft}>
+                                <lightning-tile label={catAttributes.category} type="media" key={catAttributes.category}> 
+                                    <lightning-icon slot="media" icon-name={catAttributes.iconName}></lightning-icon>
+                                    <div class="slds-grid slds-wrap">
+                                        <template for:each={catAttributes.attributes} for:item="att">
+                                            <div class="slds-col slds-size_6-of-12" key={att.displayName}>
+                                                <div class="slds-truncate" title={att.displayName}>{att.displayName}</div>
+                                            </div>
+                                            <div class="slds-col slds-size_6-of-12" key={att.value}>
+                                                <div class="slds-truncate" title={att.value}>{att.value}</div>
+                                            </div>
+                                        </template>                                   
+                                    </div>                              
+                                </lightning-tile>
+                            </template>                                    
+                        </template>
+                    </div>
+                    <div class="slds-col slds-size_6-of-12">
+                        <template for:each={userAccount.categoryAttributes} for:item="catAttributes"> 
+                            <template if:false={catAttributes.isLeft}>
+                                <lightning-tile label={catAttributes.category} type="media" key={catAttributes.category}> 
+                                    <lightning-icon slot="media" icon-name={catAttributes.iconName}></lightning-icon>
+                                    <div class="slds-grid slds-wrap">
+                                        <template for:each={catAttributes.attributes} for:item="att">
+                                            <div class="slds-col slds-size_6-of-12" key={att.displayName}>
+                                                <div class="slds-truncate" title={att.displayName}>{att.displayName}</div>
+                                            </div>
+                                            <div class="slds-col slds-size_6-of-12" key={att.value}>
+                                                <div class="slds-truncate" title={att.value}>{att.value}</div>
+                                            </div>
+                                        </template>                                   
+                                    </div>                              
+                                </lightning-tile>
+                            </template>                                    
+                        </template>
+                    </div>
+                </div>           
+            </template>
+        </div>       
+    </lightning-card>
+</template>

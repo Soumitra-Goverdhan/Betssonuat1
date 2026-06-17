@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Profile_Exclusion_Rules__c</fullName>
+    <externalId>false</externalId>
+    <label>Profile Exclusion Rules</label>
+    <referenceTo>Profile_Exclusion_Rules__c</referenceTo>
+    <relationshipLabel>KAM Profile</relationshipLabel>
+    <relationshipName>KAM_Profile_Profile_Exclusion_Rules</relationshipName>
+    <relationshipOrder>1</relationshipOrder>
+    <reparentableMasterDetail>true</reparentableMasterDetail>
+    <trackTrending>false</trackTrending>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

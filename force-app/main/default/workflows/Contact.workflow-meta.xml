@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fieldUpdates>
+        <fullName>Update_Contact_Next_Anniversary</fullName>
+        <field>Next_Anniversary__c</field>
+        <formula>DATE((YEAR(  Next_Anniversary__c )+1), MONTH( Next_Anniversary__c ), DAY( Next_Anniversary__c ))</formula>
+        <name>Update Contact Next Anniversary</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <fieldUpdates>
+        <fullName>Update_Contact_Next_Birthday</fullName>
+        <field>Next_Birthday__c</field>
+        <formula>DATE((YEAR( Next_Birthday__c )+1), MONTH( Next_Birthday__c ), DAY( Next_Birthday__c ))</formula>
+        <name>Update Contact Next Birthday</name>
+        <notifyAssignee>false</notifyAssignee>
+        <operation>Formula</operation>
+        <protected>false</protected>
+        <reevaluateOnChange>true</reevaluateOnChange>
+    </fieldUpdates>
+    <rules>
+        <fullName>Test</fullName>
+        <active>false</active>
+        <criteriaItems>
+            <field>Contact.Accept_Email_Offers__c</field>
+            <operation>equals</operation>
+            <value>False</value>
+        </criteriaItems>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+        <workflowTimeTriggers>
+            <timeLength>30</timeLength>
+            <workflowTimeTriggerUnit>Days</workflowTimeTriggerUnit>
+        </workflowTimeTriggers>
+    </rules>
+    <rules>
+        <fullName>VIP - 14 days Inactive LLD</fullName>
+        <actions>
+            <name>Account_has_been_inactive_for_14_days</name>
+            <type>Task</type>
+        </actions>
+        <active>false</active>
+        <description>Triggers when last login date = today - 14</description>
+        <formula>AND(Last_Login_Date__c = (NOW()-14),  Is_Managed__c  = TRUE,  User_Account_Status__c = &apos;Active&apos;)</formula>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <rules>
+        <fullName>VIP - 30 Days without activity</fullName>
+        <actions>
+            <name>Account_has_been_inactive_for_30_days</name>
+            <type>Task</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Contact.Deposit_Amount_30d__c</field>
+            <operation>equals</operation>
+            <value>0</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Contact.Accounting_Revenue_30d__c</field>
+            <operation>equals</operation>
+            <value>0</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Contact.User_Account_Status__c</field>
+            <operation>equals</operation>
+            <value>Active</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Contact.Is_Managed__c</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </criteriaItems>
+        <description>Triggers when an account has AR30Days = 0 AND DepAmt30Days = 0</description>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <rules>
+        <fullName>VIP - 60 days Inactive LLD</fullName>
+        <actions>
+            <name>Account_has_been_inactive_for_60_days</name>
+            <type>Task</type>
+        </actions>
+        <active>false</active>
+        <description>Triggers when last login date = today - 60</description>
+        <formula>AND(Last_Login_Date__c = (NOW()-60),  Is_Managed__c  = TRUE,  User_Account_Status__c = &apos;Active&apos;)</formula>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <rules>
+        <fullName>VIP - 7 Days without activity</fullName>
+        <actions>
+            <name>Account_has_been_inactive_for_7_days</name>
+            <type>Task</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Contact.Deposit_Amount_7d__c</field>
+            <operation>equals</operation>
+            <value>0</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Contact.Accounting_Revenue_7d__c</field>
+            <operation>equals</operation>
+            <value>0</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Contact.User_Account_Status__c</field>
+            <operation>equals</operation>
+            <value>Active</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Contact.Is_Managed__c</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </criteriaItems>
+        <description>Triggers when an account has AR7Days = 0 AND DepAmt7Days = 0</description>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <rules>
+        <fullName>VIP - Account assigned</fullName>
+        <actions>
+            <name>Account_Assigned_to_you</name>
+            <type>Task</type>
+        </actions>
+        <active>false</active>
+        <description>Triggers when an account is assigned to you - automatically creates a task to check the account</description>
+        <formula>AND(ISCHANGED(  OwnerId ), Is_Managed__c = true,  RecordType.Id 
+ = &apos;01224000001111h&apos;)</formula>
+        <triggerType>onAllChanges</triggerType>
+    </rules>
+    <rules>
+        <fullName>VIP - Generosity above limit</fullName>
+        <active>false</active>
+        <criteriaItems>
+            <field>Contact.Bonus_Given_7d__c</field>
+            <operation>greaterThan</operation>
+            <value>2500</value>
+        </criteriaItems>
+        <description>Triggers when Bonus Given 7d &gt; 2500</description>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <rules>
+        <fullName>VIP - Has a birthday in 3 days</fullName>
+        <actions>
+            <name>VIP_Player_has_his_birthday_in_3_days</name>
+            <type>Task</type>
+        </actions>
+        <active>false</active>
+        <description>Triggers three days before a user&apos;s birthday.</description>
+        <formula>AND((MONTH( DOB__c ) = MONTH(  TODAY() )),DAY( DOB__c + 3 ) = DAY( TODAY() ),  Is_Managed__c  = TRUE,  User_Account_Status__c = &apos;Active&apos;)</formula>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <rules>
+        <fullName>VIP - Self Exclusion Ends TEST</fullName>
+        <actions>
+            <name>Self_Exclusion_will_expire_in_3_days</name>
+            <type>Task</type>
+        </actions>
+        <active>false</active>
+        <description>Triggers 3 days before the end of a self-exclusion period, based on the Self Excusion End Date attribute</description>
+        <formula>AND(Self_Exclusion_End_Date__c  =  NOW() + 3,  Is_Managed__c = True)</formula>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <rules>
+        <fullName>VIP - Self-Exclusion Notification</fullName>
+        <actions>
+            <name>Account_has_entered_self_exclusion</name>
+            <type>Task</type>
+        </actions>
+        <active>false</active>
+        <criteriaItems>
+            <field>Contact.User_Account_Status__c</field>
+            <operation>contains</operation>
+            <value>exclus</value>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Contact.Is_Managed__c</field>
+            <operation>equals</operation>
+            <value>True</value>
+        </criteriaItems>
+        <description>Triggers when a customer enters self-exclusion, creates a task</description>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+    </rules>
+    <rules>
+        <fullName>VIP - Trigger Anniversary Task</fullName>
+        <active>false</active>
+        <criteriaItems>
+            <field>Contact.Next_Anniversary__c</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Contact.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Users Accounts</value>
+        </criteriaItems>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+        <workflowTimeTriggers>
+            <actions>
+                <name>Update_Contact_Next_Anniversary</name>
+                <type>FieldUpdate</type>
+            </actions>
+            <offsetFromField>Contact.Next_Anniversary__c</offsetFromField>
+            <timeLength>-3</timeLength>
+            <workflowTimeTriggerUnit>Days</workflowTimeTriggerUnit>
+        </workflowTimeTriggers>
+    </rules>
+    <rules>
+        <fullName>VIP - Trigger Birthday Task</fullName>
+        <active>false</active>
+        <criteriaItems>
+            <field>Contact.Next_Birthday__c</field>
+            <operation>notEqual</operation>
+        </criteriaItems>
+        <criteriaItems>
+            <field>Contact.RecordTypeId</field>
+            <operation>equals</operation>
+            <value>Users Accounts</value>
+        </criteriaItems>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+        <workflowTimeTriggers>
+            <actions>
+                <name>Update_Contact_Next_Birthday</name>
+                <type>FieldUpdate</type>
+            </actions>
+            <offsetFromField>Contact.Next_Birthday__c</offsetFromField>
+            <timeLength>-3</timeLength>
+            <workflowTimeTriggerUnit>Days</workflowTimeTriggerUnit>
+        </workflowTimeTriggers>
+    </rules>
+    <tasks>
+        <fullName>Account_Assigned_to_you</fullName>
+        <assignedToType>owner</assignedToType>
+        <description>A new account has been assigned to your portfolio.</description>
+        <dueDateOffset>3</dueDateOffset>
+        <notifyAssignee>true</notifyAssignee>
+        <offsetFromField>Contact.CreatedDate</offsetFromField>
+        <priority>Normal</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>Account Assigned to you</subject>
+    </tasks>
+    <tasks>
+        <fullName>Account_has_been_inactive_for_14_days</fullName>
+        <assignedToType>owner</assignedToType>
+        <description>This is an automated task.</description>
+        <dueDateOffset>3</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <priority>Normal</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>Account has been inactive for 14 days</subject>
+    </tasks>
+    <tasks>
+        <fullName>Account_has_been_inactive_for_30_days</fullName>
+        <assignedToType>owner</assignedToType>
+        <description>This is an automated task.</description>
+        <dueDateOffset>1</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <priority>Normal</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>Account has been inactive for 30 days</subject>
+    </tasks>
+    <tasks>
+        <fullName>Account_has_been_inactive_for_60_days</fullName>
+        <assignedToType>owner</assignedToType>
+        <dueDateOffset>3</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <priority>Low</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>Account has been inactive for 60 days</subject>
+    </tasks>
+    <tasks>
+        <fullName>Account_has_been_inactive_for_7_days</fullName>
+        <assignedToType>owner</assignedToType>
+        <description>This is an automated task. Contact your system administrator if you encounter any issue with it.</description>
+        <dueDateOffset>1</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <priority>High</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>Account has been inactive for 7 days</subject>
+    </tasks>
+    <tasks>
+        <fullName>Account_has_entered_self_exclusion</fullName>
+        <assignedToType>owner</assignedToType>
+        <description>This is an automated task.</description>
+        <dueDateOffset>2</dueDateOffset>
+        <notifyAssignee>true</notifyAssignee>
+        <priority>High</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>Account has entered self-exclusion</subject>
+    </tasks>
+    <tasks>
+        <fullName>Self_Exclusion_will_expire_in_3_days</fullName>
+        <assignedToType>owner</assignedToType>
+        <dueDateOffset>3</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <priority>High</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>Self-Exclusion will expire in 3 days</subject>
+    </tasks>
+    <tasks>
+        <fullName>VIP_Player_has_his_birthday_in_3_days</fullName>
+        <assignedToType>owner</assignedToType>
+        <description>This is an automated task.</description>
+        <dueDateOffset>3</dueDateOffset>
+        <notifyAssignee>false</notifyAssignee>
+        <priority>High</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>VIP Player has his birthday in 3 days</subject>
+    </tasks>
+</Workflow>

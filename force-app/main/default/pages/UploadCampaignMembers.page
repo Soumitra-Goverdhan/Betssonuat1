@@ -1,0 +1,53 @@
+<apex:page standardController="Campaign" extensions="FileUploader">
+ <style>
+       .body{
+         background-color: #ffffff;
+         border-width: 0px;
+       }
+       
+       .formEdit{   
+            background-color: #ffffff;
+            border-width: 0px;
+            text-align: center;
+            text-indent: 50px;
+            padding: 15px;
+        }
+        
+        #j_id0:j_id1:j_id4{
+            background-color: #ffffff;
+            border-width: 0px;
+        }
+        
+        .inputEdit{
+            padding-top: 0px;
+            font-size: 15px;
+            font-family: Arial;
+        }
+       </style>
+       
+      <apex:form styleClass="formEdit">
+      <apex:actionFunction name="UploadCMs" action="{!ReadFile}"/>
+        <apex:pageBlock >
+            <center>
+                <apex:inputFile value="{!contentFile}" filename="{!nameFile}" styleClass="inputEdit"/>
+            </center>
+        </apex:pageBlock>
+     </apex:form>
+      
+     <script type='text/javascript' src='/canvas/sdk/js/publisher.js'></script> 
+     <script> 
+        Sfdc.canvas.publisher.subscribe({name: "publisher.showPanel", 
+            onData:function(e) { Sfdc.canvas.publisher.publish(
+            {name:"publisher.setValidForSubmit", payload:"true"}); }
+        }); 
+        
+        Sfdc.canvas.publisher.subscribe({ name: "publisher.post", 
+            onData: function(e) {
+        
+                UploadCMs();    
+                
+            Sfdc.canvas.publisher.publish({ name: "publisher.close", payload:{ refresh:"false" }}); 
+        }}); 
+    
+    </script>
+</apex:page>

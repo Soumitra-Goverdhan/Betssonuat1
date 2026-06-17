@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>KAM_Profile_Round_Robin_or_Existing</fullName>
+    <active>true</active>
+    <errorConditionFormula>Round_Robin__c  = True  &amp;&amp;  Update_All_Existing_Records__c = TRUE</errorConditionFormula>
+    <errorMessage>Either Round Robin or Update All Existing Records may be selected. Only one option may be checked.</errorMessage>
+</ValidationRule>

@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>ChatterNotification</name>
+        <label>ChatterNotification</label>
+        <locationX>203</locationX>
+        <locationY>566</locationY>
+        <actionName>chatterPost</actionName>
+        <actionType>chatterPost</actionType>
+        <inputParameters>
+            <name>subjectNameOrId</name>
+            <value>
+                <elementReference>ChatterGrp.Id</elementReference>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>text</name>
+            <value>
+                <elementReference>SelfExcludedExpiryMsg</elementReference>
+            </value>
+        </inputParameters>
+        <nameSegment>chatterPost</nameSegment>
+    </actionCalls>
+    <apiVersion>49.0</apiVersion>
+    <decisions>
+        <name>Country_Found</name>
+        <label>Country Found?</label>
+        <locationX>197</locationX>
+        <locationY>122</locationY>
+        <defaultConnectorLabel>[Default Outcome]</defaultConnectorLabel>
+        <rules>
+            <name>CountryFound</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>Country</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Find_Brand_Name</targetReference>
+            </connector>
+            <label>CountryFound</label>
+        </rules>
+    </decisions>
+    <decisions>
+        <name>Group_Found</name>
+        <label>Group Found</label>
+        <locationX>198</locationX>
+        <locationY>461</locationY>
+        <defaultConnectorLabel>[Default Outcome]</defaultConnectorLabel>
+        <rules>
+            <name>Chatter_Found</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>ChatterGrp</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>ChatterNotification</targetReference>
+            </connector>
+            <label>Group Found</label>
+        </rules>
+    </decisions>
+    <interviewLabel>VIP - Post to Market Chatter {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>VIP - Post to Market Chatter</label>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Contact_Country</name>
+        <label>Find Contact Country</label>
+        <locationX>199</locationX>
+        <locationY>18</locationY>
+        <assignNullValuesIfNoRecordsFound>true</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Country_Found</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>CurrentContact.Country__c</elementReference>
+            </value>
+        </filters>
+        <object>Country__c</object>
+        <outputReference>Country</outputReference>
+        <queriedFields>Chatter_Group__c</queriedFields>
+    </recordLookups>
+    <recordLookups>
+        <name>Find_Brand_Name</name>
+        <label>Find Brand Name</label>
+        <locationX>201</locationX>
+        <locationY>245</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Find_Chatter_Group</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>CurrentContact.Brand_Name__c</elementReference>
+            </value>
+        </filters>
+        <object>Brand__c</object>
+        <outputReference>Brand</outputReference>
+        <queriedFields>Name</queriedFields>
+    </recordLookups>
+    <recordLookups>
+        <name>Find_Chatter_Group</name>
+        <label>Find Chatter Group</label>
+        <locationX>200</locationX>
+        <locationY>352</locationY>
+        <assignNullValuesIfNoRecordsFound>true</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Group_Found</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Name</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>Country.Chatter_Group__c</elementReference>
+            </value>
+        </filters>
+        <object>CollaborationGroup</object>
+        <outputReference>ChatterGrp</outputReference>
+        <queriedFields>Id</queriedFields>
+    </recordLookups>
+    <startElementReference>Contact_Country</startElementReference>
+    <status>Active</status>
+    <textTemplates>
+        <name>SelfExcludedExpiryMsg</name>
+        <isViewedAsPlainText>false</isViewedAsPlainText>
+        <text>{!CurrentContact.FirstName} {!CurrentContact.LastName} will be exiting self-exclusion state within 3 days.
+- 
+Brand: {!Brand.Name}
+Customer ID: {!CurrentContact.customerGuid__c}
+-
+Max Scores: CA-{!CurrentContact.GOC_Max_Score__c}, SB-{!CurrentContact.SB_Max_Score__c}, PK-{!CurrentContact.POK_Max_Score__c}</text>
+    </textTemplates>
+    <variables>
+        <name>Brand</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Brand__c</objectType>
+    </variables>
+    <variables>
+        <name>ChatterGrp</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>CollaborationGroup</objectType>
+    </variables>
+    <variables>
+        <name>Country</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Country__c</objectType>
+    </variables>
+    <variables>
+        <name>CurrentContact</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>true</isInput>
+        <isOutput>true</isOutput>
+        <objectType>Contact</objectType>
+    </variables>
+</Flow>

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Multi_Portuguese_Answer__c</fullName>
+    <externalId>false</externalId>
+    <label>Multi Portuguese Answer</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bônus</fullName>
+                <default>false</default>
+                <label>Bônus</label>
+            </value>
+            <value>
+                <fullName>Apostas Grátis</fullName>
+                <default>false</default>
+                <label>Apostas Grátis</label>
+            </value>
+            <value>
+                <fullName>Giros Grátis</fullName>
+                <default>false</default>
+                <label>Giros Grátis</label>
+            </value>
+            <value>
+                <fullName>Torneios (Rankings com prêmios de alto valor)</fullName>
+                <default>false</default>
+                <label>Torneios (Rankings com prêmios de alto valor)</label>
+            </value>
+            <value>
+                <fullName>Ofertas de porcentagem (%) de Cashback</fullName>
+                <default>false</default>
+                <label>Ofertas de porcentagem (%) de Cashback</label>
+            </value>
+            <value>
+                <fullName>Acesso a novos jogos antes do lançamento geral</fullName>
+                <default>false</default>
+                <label>Acesso a novos jogos antes do lançamento geral</label>
+            </value>
+            <value>
+                <fullName>Dispositivos tecnológicos e eletrônicos mais recentes</fullName>
+                <default>false</default>
+                <label>Dispositivos tecnológicos e eletrônicos mais recentes</label>
+            </value>
+            <value>
+                <fullName>Mercadorias de marcas de luxo</fullName>
+                <default>false</default>
+                <label>Mercadorias de marcas de luxo</label>
+            </value>
+            <value>
+                <fullName>Vales-presente (Amazon, restaurantes refinados, spa, etc)</fullName>
+                <default>false</default>
+                <label>Vales-presente (Amazon, restaurantes refinados, spa, etc)</label>
+            </value>
+            <value>
+                <fullName>Atendimento ao cliente rápido e competente</fullName>
+                <default>false</default>
+                <label>Atendimento ao cliente rápido e competente</label>
+            </value>
+            <value>
+                <fullName>Depósitos/saques rápidos e fáceis</fullName>
+                <default>false</default>
+                <label>Depósitos/saques rápidos e fáceis</label>
+            </value>
+            <value>
+                <fullName>Recompensas e promoções personalizadas</fullName>
+                <default>false</default>
+                <label>Recompensas e promoções personalizadas</label>
+            </value>
+            <value>
+                <fullName>Convites para eventos</fullName>
+                <default>false</default>
+                <label>Convites para eventos</label>
+            </value>
+            <value>
+                <fullName>Gerenciamento de conta dedicado</fullName>
+                <default>false</default>
+                <label>Gerenciamento de conta dedicado</label>
+            </value>
+            <value>
+                <fullName>Presentes ocasionais</fullName>
+                <default>false</default>
+                <label>Presentes ocasionais</label>
+            </value>
+            <value>
+                <fullName>Ligação telefônica</fullName>
+                <default>false</default>
+                <label>Ligação telefônica</label>
+            </value>
+            <value>
+                <fullName>E-mail</fullName>
+                <default>false</default>
+                <label>E-mail</label>
+            </value>
+            <value>
+                <fullName>SMS/Mensagem de texto</fullName>
+                <default>false</default>
+                <label>SMS/Mensagem de texto</label>
+            </value>
+            <value>
+                <fullName>Aplicativos de mensagens</fullName>
+                <default>false</default>
+                <label>Aplicativos de mensagens</label>
+            </value>
+            <value>
+                <fullName>0 – 25%</fullName>
+                <default>false</default>
+                <label>0 – 25%</label>
+            </value>
+            <value>
+                <fullName>25 – 50%</fullName>
+                <default>false</default>
+                <label>25 – 50%</label>
+            </value>
+            <value>
+                <fullName>50 – 75%</fullName>
+                <default>false</default>
+                <label>50 – 75%</label>
+            </value>
+            <value>
+                <fullName>75 - 100%</fullName>
+                <default>false</default>
+                <label>75 - 100%</label>
+            </value>
+            <value>
+                <fullName>Velocidade e métodos para depositar/sacar</fullName>
+                <default>false</default>
+                <label>Velocidade e métodos para depositar/sacar</label>
+            </value>
+            <value>
+                <fullName>Qualidade e velocidade do atendimento ao cliente</fullName>
+                <default>false</default>
+                <label>Qualidade e velocidade do atendimento ao cliente</label>
+            </value>
+            <value>
+                <fullName>Recompensas e promoções</fullName>
+                <default>false</default>
+                <label>Recompensas e promoções</label>
+            </value>
+            <value>
+                <fullName>Benefícios exclusivos como eventos e presentes</fullName>
+                <default>false</default>
+                <label>Benefícios exclusivos como eventos e presentes</label>
+            </value>
+            <value>
+                <fullName>Variedade e qualidade dos jogos/mercados</fullName>
+                <default>false</default>
+                <label>Variedade e qualidade dos jogos/mercados</label>
+            </value>
+            <value>
+                <fullName>Shows</fullName>
+                <default>false</default>
+                <label>Shows</label>
+            </value>
+            <value>
+                <fullName>Futebol</fullName>
+                <default>false</default>
+                <label>Futebol</label>
+            </value>
+            <value>
+                <fullName>Tênis</fullName>
+                <default>false</default>
+                <label>Tênis</label>
+            </value>
+            <value>
+                <fullName>Basquete</fullName>
+                <default>false</default>
+                <label>Basquete</label>
+            </value>
+            <value>
+                <fullName>Hóquei no gelo</fullName>
+                <default>false</default>
+                <label>Hóquei no gelo</label>
+            </value>
+            <value>
+                <fullName>Fórmula 1</fullName>
+                <default>false</default>
+                <label>Fórmula 1</label>
+            </value>
+            <value>
+                <fullName>Eventos gastronômicos</fullName>
+                <default>false</default>
+                <label>Eventos gastronômicos</label>
+            </value>
+            <value>
+                <fullName>Experiências de teatro ou shows VIP (ex: Cirque du Soleil)</fullName>
+                <default>false</default>
+                <label>Experiências de teatro ou shows VIP (ex: Cirque du Soleil)</label>
+            </value>
+            <value>
+                <fullName>Viagens e eventos de hospitalidade (ex: viagens de spa, viagens de fim de semana, escapadas urbanas)</fullName>
+                <default>false</default>
+                <label>Viagens e eventos de hospitalidade (ex: viagens de spa, viagens de fim de semana, escapadas urbanas)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

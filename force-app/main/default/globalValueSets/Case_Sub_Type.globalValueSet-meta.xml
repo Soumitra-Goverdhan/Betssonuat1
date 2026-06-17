@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Data</fullName>
+        <default>false</default>
+        <label>Data</label>
+    </customValue>
+    <customValue>
+        <fullName>User_Interface</fullName>
+        <default>false</default>
+        <label>User Interface</label>
+    </customValue>
+    <customValue>
+        <fullName>Function</fullName>
+        <default>false</default>
+        <label>Function</label>
+    </customValue>
+    <customValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </customValue>
+    <masterLabel>Case Sub-Type</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

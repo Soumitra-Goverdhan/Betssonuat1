@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>AI_ScanTimeframe</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>AI_ScanTimeframe</shortDescription>
+        <value>12</value>
+    </labels>
+    <labels>
+        <fullName>Churned_List</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Churned List</shortDescription>
+        <value>Churned List</value>
+    </labels>
+    <labels>
+        <fullName>KAM_Main_List</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>KAM Main List</shortDescription>
+        <value>KAM Main List</value>
+    </labels>
+    <labels>
+        <fullName>KAM_Replacement_APEX_TEST_Report_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>KAM_Replacement_APEX_TEST_Report_Name</shortDescription>
+        <value>00O9W000000MW0wUAG</value>
+    </labels>
+    <labels>
+        <fullName>KAM_Replacement_Reports_Folder_Name</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>KAM_Replacement_Reports_Folder_Name</shortDescription>
+        <value>KAM Replacement Report</value>
+    </labels>
+    <labels>
+        <fullName>KEY_CheckForSuperUserUpdate</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>KEY_CheckForSuperUserUpdate</shortDescription>
+        <value>true</value>
+    </labels>
+    <labels>
+        <fullName>Non_VIP_user_accounts_are_not_allowed</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Non VIP user accounts are not allowed</shortDescription>
+        <value>User Accounts with this value segment are not allowed!.</value>
+    </labels>
+    <labels>
+        <fullName>Recepients_HealthCheck_Email</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Recepients HealthCheck Email</shortDescription>
+        <value>soumitra.goverdhan@nagarro.com,jonathan.camilleri@betssongroup.com,teer@betssongroup.com,nigr01@betssongroup.com</value>
+    </labels>
+    <labels>
+        <fullName>SEGMENT_VIP_DIAMOND</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SEGMENT_VIP_DIAMOND</shortDescription>
+        <value>VIP_DIAMOND</value>
+    </labels>
+    <labels>
+        <fullName>SEGMENT_VIP_KEYACCOUNT</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SEGMENT_VIP_KEYACCOUNT</shortDescription>
+        <value>VIP_KEYACCOUNT</value>
+    </labels>
+    <labels>
+        <fullName>SuperUsers</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>SuperUsers</shortDescription>
+        <value>Nadine Kinzer,Nico Grech,Olimpia Muller,Sandra Chaponan</value>
+    </labels>
+    <labels>
+        <fullName>User_Accounts_with_out_KAM_not_allowed</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>User Accounts with out KAM not allowed</shortDescription>
+        <value>User Accounts with out a KAM is not allowed.</value>
+    </labels>
+</CustomLabels>

@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Multi_Estonian_Answer__c</fullName>
+    <externalId>false</externalId>
+    <label>Multi Estonian Answer</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Boonused</fullName>
+                <default>false</default>
+                <label>Boonused</label>
+            </value>
+            <value>
+                <fullName>Tasuta panused</fullName>
+                <default>false</default>
+                <label>Tasuta panused</label>
+            </value>
+            <value>
+                <fullName>Tasuta spinnid</fullName>
+                <default>false</default>
+                <label>Tasuta spinnid</label>
+            </value>
+            <value>
+                <fullName>Sissemakseboonused</fullName>
+                <default>false</default>
+                <label>Sissemakseboonused</label>
+            </value>
+            <value>
+                <fullName>Turniirid (Edetabelid kõrgete väärtusega auhindadega)</fullName>
+                <default>false</default>
+                <label>Turniirid (Edetabelid kõrgete väärtusega auhindadega)</label>
+            </value>
+            <value>
+                <fullName>% tagastuspakkumised</fullName>
+                <default>false</default>
+                <label>% tagastuspakkumised</label>
+            </value>
+            <value>
+                <fullName>Iganädalased pakkumised</fullName>
+                <default>false</default>
+                <label>Iganädalased pakkumised</label>
+            </value>
+            <value>
+                <fullName>Juurdepääs uutele mängudele enne teisi</fullName>
+                <default>false</default>
+                <label>Juurdepääs uutele mängudele enne teisi</label>
+            </value>
+            <value>
+                <fullName>Uusimad tehnikaseadmed ja elektroonika</fullName>
+                <default>false</default>
+                <label>Uusimad tehnikaseadmed ja elektroonika</label>
+            </value>
+            <value>
+                <fullName>Luksusbrändide kaubad</fullName>
+                <default>false</default>
+                <label>Luksusbrändide kaubad</label>
+            </value>
+            <value>
+                <fullName>Kinkekaardid (Amazon, peened restoranid, spaa)</fullName>
+                <default>false</default>
+                <label>Kinkekaardid (Amazon, peened restoranid, spaa)</label>
+            </value>
+            <value>
+                <fullName>Boonus</fullName>
+                <default>false</default>
+                <label>Boonus</label>
+            </value>
+            <value>
+                <fullName>Kiire ja pädev klienditeenindus</fullName>
+                <default>false</default>
+                <label>Kiire ja pädev klienditeenindus</label>
+            </value>
+            <value>
+                <fullName>Kiired sissemaksed/väljamaksed</fullName>
+                <default>false</default>
+                <label>Kiired sissemaksed/väljamaksed</label>
+            </value>
+            <value>
+                <fullName>Personaalsed preemiad ja kampaaniad</fullName>
+                <default>false</default>
+                <label>Personaalsed preemiad ja kampaaniad</label>
+            </value>
+            <value>
+                <fullName>Kutsed üritustele</fullName>
+                <default>false</default>
+                <label>Kutsed üritustele</label>
+            </value>
+            <value>
+                <fullName>Pühendunud kontohaldus</fullName>
+                <default>false</default>
+                <label>Pühendunud kontohaldus</label>
+            </value>
+            <value>
+                <fullName>Aeg-ajalt kingitused</fullName>
+                <default>false</default>
+                <label>Aeg-ajalt kingitused</label>
+            </value>
+            <value>
+                <fullName>Telefonikõne</fullName>
+                <default>false</default>
+                <label>Telefonikõne</label>
+            </value>
+            <value>
+                <fullName>E-post</fullName>
+                <default>false</default>
+                <label>E-post</label>
+            </value>
+            <value>
+                <fullName>SMS/Tekstisõnum</fullName>
+                <default>false</default>
+                <label>SMS/Tekstisõnum</label>
+            </value>
+            <value>
+                <fullName>0 – 25%</fullName>
+                <default>false</default>
+                <label>0 – 25%</label>
+            </value>
+            <value>
+                <fullName>25 – 50%</fullName>
+                <default>false</default>
+                <label>25 – 50%</label>
+            </value>
+            <value>
+                <fullName>50 – 75%</fullName>
+                <default>false</default>
+                <label>50 – 75%</label>
+            </value>
+            <value>
+                <fullName>75 - 100%</fullName>
+                <default>false</default>
+                <label>75 - 100%</label>
+            </value>
+            <value>
+                <fullName>Sissemakse/väljamakse kiirus ja meetodid</fullName>
+                <default>false</default>
+                <label>Sissemakse/väljamakse kiirus ja meetodid</label>
+            </value>
+            <value>
+                <fullName>Klienditeeninduse kvaliteet ja kiirus</fullName>
+                <default>false</default>
+                <label>Klienditeeninduse kvaliteet ja kiirus</label>
+            </value>
+            <value>
+                <fullName>Preemiad ja kampaaniad</fullName>
+                <default>false</default>
+                <label>Preemiad ja kampaaniad</label>
+            </value>
+            <value>
+                <fullName>Eksklusiivsed eelised nagu üritused ja kingitused</fullName>
+                <default>false</default>
+                <label>Eksklusiivsed eelised nagu üritused ja kingitused</label>
+            </value>
+            <value>
+                <fullName>Mängude/turgude valik ja kvaliteet</fullName>
+                <default>false</default>
+                <label>Mängude/turgude valik ja kvaliteet</label>
+            </value>
+            <value>
+                <fullName>Kontserdid</fullName>
+                <default>false</default>
+                <label>Kontserdid</label>
+            </value>
+            <value>
+                <fullName>Jalgpall</fullName>
+                <default>false</default>
+                <label>Jalgpall</label>
+            </value>
+            <value>
+                <fullName>Tennis</fullName>
+                <default>false</default>
+                <label>Tennis</label>
+            </value>
+            <value>
+                <fullName>Korvpall</fullName>
+                <default>false</default>
+                <label>Korvpall</label>
+            </value>
+            <value>
+                <fullName>Jäähoki</fullName>
+                <default>false</default>
+                <label>Jäähoki</label>
+            </value>
+            <value>
+                <fullName>Vormel 1 Grand Prix</fullName>
+                <default>false</default>
+                <label>Vormel 1 Grand Prix</label>
+            </value>
+            <value>
+                <fullName>Peened õhtusöögid</fullName>
+                <default>false</default>
+                <label>Peened õhtusöögid</label>
+            </value>
+            <value>
+                <fullName>Teatri või VIP etenduste kogemused (nt Cirque du Soleil)</fullName>
+                <default>false</default>
+                <label>Teatri või VIP etenduste kogemused (nt Cirque du Soleil)</label>
+            </value>
+            <value>
+                <fullName>Reisid ja üritused (nt spaareisid, nädalavahetuse reisid, linnareisid)</fullName>
+                <default>false</default>
+                <label>Reisid ja üritused (nt spaareisid, nädalavahetuse reisid, linnareisid)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

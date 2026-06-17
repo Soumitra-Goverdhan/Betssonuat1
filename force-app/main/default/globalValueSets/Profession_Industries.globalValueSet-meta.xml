@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Construction</fullName>
+        <default>false</default>
+        <label>Construction</label>
+    </customValue>
+    <customValue>
+        <fullName>Defence</fullName>
+        <default>false</default>
+        <label>Defence</label>
+    </customValue>
+    <customValue>
+        <fullName>Energy &amp; Natural Resources</fullName>
+        <default>false</default>
+        <label>Energy &amp; Natural Resources</label>
+    </customValue>
+    <customValue>
+        <fullName>Entertainment</fullName>
+        <default>false</default>
+        <label>Entertainment</label>
+    </customValue>
+    <customValue>
+        <fullName>Finance / Insurance</fullName>
+        <default>false</default>
+        <label>Finance / Insurance</label>
+    </customValue>
+    <customValue>
+        <fullName>Real Estate</fullName>
+        <default>false</default>
+        <label>Real Estate</label>
+    </customValue>
+    <customValue>
+        <fullName>Health</fullName>
+        <default>false</default>
+        <label>Health</label>
+    </customValue>
+    <customValue>
+        <fullName>Politics</fullName>
+        <default>false</default>
+        <label>Politics</label>
+    </customValue>
+    <customValue>
+        <fullName>Lawyers &amp; Lobbyist</fullName>
+        <default>false</default>
+        <label>Lawyers &amp; Lobbyist</label>
+    </customValue>
+    <customValue>
+        <fullName>Retail</fullName>
+        <default>false</default>
+        <label>Retail</label>
+    </customValue>
+    <customValue>
+        <fullName>Non-profits</fullName>
+        <default>false</default>
+        <label>Non-profits</label>
+    </customValue>
+    <customValue>
+        <fullName>Transportation</fullName>
+        <default>false</default>
+        <label>Transportation</label>
+    </customValue>
+    <customValue>
+        <fullName>Misc / Other</fullName>
+        <default>false</default>
+        <label>Misc / Other</label>
+    </customValue>
+    <customValue>
+        <fullName>Entertainment - Gambling</fullName>
+        <default>false</default>
+        <label>Entertainment - Gambling</label>
+    </customValue>
+    <customValue>
+        <fullName>Nonresponsive</fullName>
+        <default>false</default>
+        <label>Nonresponsive</label>
+    </customValue>
+    <customValue>
+        <fullName>Marketing</fullName>
+        <default>false</default>
+        <label>Marketing</label>
+    </customValue>
+    <customValue>
+        <fullName>Pharmaceutical</fullName>
+        <default>false</default>
+        <label>Pharmaceutical</label>
+    </customValue>
+    <masterLabel>Profession Industries</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

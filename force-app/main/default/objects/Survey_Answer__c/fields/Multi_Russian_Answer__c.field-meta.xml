@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Multi_Russian_Answer__c</fullName>
+    <externalId>false</externalId>
+    <label>Multi Russian Answer</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Бонусы</fullName>
+                <default>false</default>
+                <label>Бонусы</label>
+            </value>
+            <value>
+                <fullName>Бесплатные ставки</fullName>
+                <default>false</default>
+                <label>Бесплатные ставки</label>
+            </value>
+            <value>
+                <fullName>Бесплатные спины</fullName>
+                <default>false</default>
+                <label>Бесплатные спины</label>
+            </value>
+            <value>
+                <fullName>Бонусы на депозит</fullName>
+                <default>false</default>
+                <label>Бонусы на депозит</label>
+            </value>
+            <value>
+                <fullName>Турниры (Лидерборды с ценными призами)</fullName>
+                <default>false</default>
+                <label>Турниры (Лидерборды с ценными призами)</label>
+            </value>
+            <value>
+                <fullName>Предложения с % кэшбэком</fullName>
+                <default>false</default>
+                <label>Предложения с % кэшбэком</label>
+            </value>
+            <value>
+                <fullName>Доступ к новым играм до общего релиза</fullName>
+                <default>false</default>
+                <label>Доступ к новым играм до общего релиза</label>
+            </value>
+            <value>
+                <fullName>Новейшие технические гаджеты и электроника</fullName>
+                <default>false</default>
+                <label>Новейшие технические гаджеты и электроника</label>
+            </value>
+            <value>
+                <fullName>Товары люксовых брендов</fullName>
+                <default>false</default>
+                <label>Товары люксовых брендов</label>
+            </value>
+            <value>
+                <fullName>Подарочные сертификаты (Amazon, рестораны высокой кухни, спа)</fullName>
+                <default>false</default>
+                <label>Подарочные сертификаты (Amazon, рестораны высокой кухни, спа)</label>
+            </value>
+            <value>
+                <fullName>Бонус</fullName>
+                <default>false</default>
+                <label>Бонус</label>
+            </value>
+            <value>
+                <fullName>Быстрое и компетентное обслуживание клиентов</fullName>
+                <default>false</default>
+                <label>Быстрое и компетентное обслуживание клиентов</label>
+            </value>
+            <value>
+                <fullName>Ускоренные депозиты/выводы средств</fullName>
+                <default>false</default>
+                <label>Ускоренные депозиты/выводы средств</label>
+            </value>
+            <value>
+                <fullName>Персонализированные награды и акции</fullName>
+                <default>false</default>
+                <label>Персонализированные награды и акции</label>
+            </value>
+            <value>
+                <fullName>Приглашения на мероприятия</fullName>
+                <default>false</default>
+                <label>Приглашения на мероприятия</label>
+            </value>
+            <value>
+                <fullName>Индивидуальное сопровождение аккаунта</fullName>
+                <default>false</default>
+                <label>Индивидуальное сопровождение аккаунта</label>
+            </value>
+            <value>
+                <fullName>Периодические подарки</fullName>
+                <default>false</default>
+                <label>Периодические подарки</label>
+            </value>
+            <value>
+                <fullName>По телефону</fullName>
+                <default>false</default>
+                <label>По телефону</label>
+            </value>
+            <value>
+                <fullName>По электронной почте</fullName>
+                <default>false</default>
+                <label>По электронной почте</label>
+            </value>
+            <value>
+                <fullName>Через SMS/Текстовые сообщения</fullName>
+                <default>false</default>
+                <label>Через SMS/Текстовые сообщения</label>
+            </value>
+            <value>
+                <fullName>0 – 25%</fullName>
+                <default>false</default>
+                <label>0 – 25%</label>
+            </value>
+            <value>
+                <fullName>25 – 50%</fullName>
+                <default>false</default>
+                <label>25 – 50%</label>
+            </value>
+            <value>
+                <fullName>50 – 75%</fullName>
+                <default>false</default>
+                <label>50 – 75%</label>
+            </value>
+            <value>
+                <fullName>75 - 100%</fullName>
+                <default>false</default>
+                <label>75 - 100%</label>
+            </value>
+            <value>
+                <fullName>Скорость и методы депозита/вывода средств</fullName>
+                <default>false</default>
+                <label>Скорость и методы депозита/вывода средств</label>
+            </value>
+            <value>
+                <fullName>Качество и скорость обслуживания клиентов</fullName>
+                <default>false</default>
+                <label>Качество и скорость обслуживания клиентов</label>
+            </value>
+            <value>
+                <fullName>Награды и акции</fullName>
+                <default>false</default>
+                <label>Награды и акции</label>
+            </value>
+            <value>
+                <fullName>Эксклюзивные преимущества, такие как мероприятия и подарки</fullName>
+                <default>false</default>
+                <label>Эксклюзивные преимущества, такие как мероприятия и подарки</label>
+            </value>
+            <value>
+                <fullName>Ассортимент и качество игр / рынков</fullName>
+                <default>false</default>
+                <label>Ассортимент и качество игр / рынков</label>
+            </value>
+            <value>
+                <fullName>Концерты</fullName>
+                <default>false</default>
+                <label>Концерты</label>
+            </value>
+            <value>
+                <fullName>Футбол</fullName>
+                <default>false</default>
+                <label>Футбол</label>
+            </value>
+            <value>
+                <fullName>Теннис</fullName>
+                <default>false</default>
+                <label>Теннис</label>
+            </value>
+            <value>
+                <fullName>Баскетбол</fullName>
+                <default>false</default>
+                <label>Баскетбол</label>
+            </value>
+            <value>
+                <fullName>Хоккей</fullName>
+                <default>false</default>
+                <label>Хоккей</label>
+            </value>
+            <value>
+                <fullName>Гран-при Формулы 1</fullName>
+                <default>false</default>
+                <label>Гран-при Формулы 1</label>
+            </value>
+            <value>
+                <fullName>Мероприятия высокой кухни</fullName>
+                <default>false</default>
+                <label>Мероприятия высокой кухни</label>
+            </value>
+            <value>
+                <fullName>Театр или VIP-шоу (например, Cirque du Soleil)</fullName>
+                <default>false</default>
+                <label>Театр или VIP-шоу (например, Cirque du Soleil)</label>
+            </value>
+            <value>
+                <fullName>Поездки и мероприятия с особым уровнем сервиса (например, поездки в спа, выходные поездки, городские туры)</fullName>
+                <default>false</default>
+                <label>Поездки и мероприятия с особым уровнем сервиса (например, поездки в спа, выходные поездки, городские туры)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

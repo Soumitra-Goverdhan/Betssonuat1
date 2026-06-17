@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Is_UserAccount_Contact_Deletion_Active__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Togler to Start/Stop user accounts (contacts) deletion</description>
+    <externalId>false</externalId>
+    <label>Is UserAccount(Contact)Deletion Active?</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

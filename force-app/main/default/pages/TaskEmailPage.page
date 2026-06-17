@@ -1,0 +1,5 @@
+<apex:page standardController="Task" extensions="TaskControllerExtension">
+	<apex:form rendered="{!Task.Email_Attachment_Id__c != null}">
+		<apex:outputText value="{!EmailBody}" escape="false" />
+	</apex:form>
+</apex:page>

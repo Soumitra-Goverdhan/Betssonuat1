@@ -1,0 +1,28 @@
+.chart-container {
+  width: 100% !important;
+  height: 700px;
+  position: relative;
+}
+
+.chart {
+  width: 100% !important;
+  height: 80% !important;
+}
+.chart-container canvas {
+    width: 100% !important;
+    height: 80% !important;
+}
+.pills-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 16px;
+    background: linear-gradient(135deg, #f0f4ff, #e6f0ff);
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 112, 210, 0.3); /* subtle blue glow */
+    border: 1px solid #3917e4;
+    max-width: 600px;
+    margin: 0 auto;
+    transition: box-shadow 0.3s ease-in-out;
+}

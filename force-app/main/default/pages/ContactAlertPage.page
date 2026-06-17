@@ -1,0 +1,12 @@
+<apex:page standardController="Contact" extensions="ContactControllerExtension">
+
+<apex:stylesheet value="{!$Resource.alert}"/>
+<apex:stylesheet value="{!$Resource.Icon_Information}"/>
+	<apex:form rendered="{!Contact.Display_Segment_Update_Alert__c == true}">
+		<warning>
+			<img src="{!$Resource.Icon_Information}" border="0"/>
+			<apex:outputText: value="Segment section has been updated." />
+		</warning>
+		<apex:commandLink id="cmdlink" value="Dismiss" action="{!Dismiss}"/>
+	</apex:form>
+</apex:page>

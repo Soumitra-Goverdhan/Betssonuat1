@@ -1,0 +1,17 @@
+<template>
+    <lightning-card title="Survey Answers" icon-name="standard:search">
+        <div slot="actions" class="slds-m-right_small">
+            <lightning-combobox label="Language" variant="label-hidden" value={selectedLanguage} options={languageOptions} onchange={handleLanguageChange} placeholder="Select Language"></lightning-combobox>
+        </div>
+
+        <template if:true={surveyAnswers}>
+            <div class="slds-p-around_medium">
+                <lightning-datatable key-field="Id" data={surveyAnswers} columns={columns}></lightning-datatable>
+            </div>
+        </template>
+
+        <template if:false={surveyAnswers}>
+            <div class="slds-p-around_medium slds-text-color_weak">No answers found for the selected language.</div>
+        </template>
+    </lightning-card>
+</template>

@@ -1,0 +1,49 @@
+<apex:page standardController="Contact" extensions="ContactStatusControllerExtension">
+       
+ <style>
+    #col1,#col2,#col3,#col4{padding-top: 0px !important; padding-bottom: 0px !important; width:24.4%; display:inline-block; height:35px; border:1px solid rgb(216, 221, 230); text-align: center; vertical-align: middle; line-height:normal;}
+     .formStyle{text-align: center; vertical-align:middle; padding: -5px !important;}
+   
+    .fieldValue{background-color:transparent; text-align: center; font-family: 'Salesforce Sans',Arial,sans-serif; line-height:18px; font-size: 12px; color: rgb(22, 50, 92); word-wrap:break-word; text-size-adjust:100%; font-weight:bold;}      
+    .bPageBlock {font-family: 'Salesforce Sans',Arial,sans-serif !important ; line-height:1.5; background-color: rgb(244, 246, 249) !important; border: 1px solid rgb(216, 221, 230); color:rgb(22, 50, 92) !important; }
+    .flexipageCard{padding-top: 0px !important; padding-bottom:0px !important; }
+    .body{padding: 0px !important; margin: 0px !important;}
+    
+ </style>
+  
+ <apex:form rendered="{!Contact.Id != null}" styleClass="formStyle">
+         <apex:pageblock tabStyle="Contact" id="statusbar" >
+            <div id="col1">          
+                  <apex:outputText value="{!Contact.User_Account_Status__c}" rendered="{!Contact.User_Account_Status__c = "Active"}" label="" styleClass="fieldValue" style="color:#197311"/>    
+                  <apex:outputText value="{!Contact.User_Account_Status__c}" rendered="{!Contact.User_Account_Status__c = "ExceedNumberOfFailedLogins"}" label="" styleClass="fieldValue" style="color:#FF6100"/>    
+                  <apex:outputText value="{!Contact.User_Account_Status__c}" rendered="{!StatusRed =true}" label="" styleClass="fieldValue" style="color:#EC1313"/>    
+                 <br/>
+                  <apex:outputText value="Last Updated: {!Contact.Status_Update_Date__c}" label="" styleClass="fieldValue" style="font-size: 10px; font-weight: normal; font-style:italic;"/>
+                 
+            </div>
+                            
+            <div id="col2">
+                   <apex:outputText value="{!Contact.Value_Segment__c}" rendered="{!ValueSegGreen =true}" label="" styleClass="fieldValue" style="color:#197311"/>
+                   <apex:outputText value="{!Contact.Value_Segment__c}" rendered="{!Contact.Value_Segment__c = "VIP"}" label="" styleClass="fieldValue" style="color:#FF6100"/>
+                   <apex:outputText value="{!Contact.Value_Segment__c}" rendered="{!ValueSegRed =true}" label="" styleClass="fieldValue" style="color:#EC1313"/>
+                 <br/>
+                   <apex:outputText value="Segmentation Data Last Updated: {!UpdatedValueSegmentDate}" label="" styleClass="fieldValue" style="font-size: 10px; font-weight: normal; font-style:italic;"/>
+            </div>
+            
+            <div id="col3" style="padding-top:17.5px;">
+                   <apex:outputText value="Accepts Personal Contact" rendered="{!Contact.Accept_Personal_Contact__c = "Yes"}" label="" styleClass="fieldValue" style="color:#197311;"/>
+                   <apex:outputText value="Unconfirmed Personal Contact" rendered="{!Contact.Accept_Personal_Contact__c = "Unconfirmed"}" label="" styleClass="fieldValue" style="color:#FF6100;"/>
+                   <apex:outputText value="No Personal Contact" rendered="{!Contact.Accept_Personal_Contact__c = "No"}" label="" styleClass="fieldValue" style="color:#EC1313;"/>              
+            </div>
+            
+            <div id="col4">
+                   <apex:outputText value="Prefers Contact by {!PreferredContactMethod} " rendered="{!CheckExclusivity=false}" label="" styleClass="fieldValue" style="color:#197311"/>              
+                   <apex:outputText value="Only to be Contacted by {!PreferredContactMethod}" rendered="{!CheckExclusivity=true}" label="" styleClass="fieldValue" style="color:#EC1313"/>                   
+            </div>
+            
+            
+        </apex:pageblock>
+                
+ </apex:form>
+
+</apex:page>

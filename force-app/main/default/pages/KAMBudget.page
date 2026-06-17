@@ -1,0 +1,64 @@
+<apex:page standardController="Budget__c" extensions="MerchandisingBudgetExtension">
+    <apex:pageBlock title="{!budget.Name}">
+       <apex:form >
+         <table >
+            <tr>
+                <td><b>KAM Name </b></td>
+                <td>{!budget.Key_Account_Manager__r.Name}</td>
+                <td style="width:50%;"></td>
+                <td><b>Country </b></td>
+                <td>{!budget.Key_Account_Manager__r.Country}</td>  
+             </tr> 
+             <tr>
+                <td><b>PO Number </b></td>
+                <td><apex:inputField value="{!budget.PO_Number__c}"/></td>
+                <td style="width:50%;"></td>
+                <td><b>Project Codes </b></td>
+                 <td><apex:inputField value="{!budget.Project_Codes__c}"/></td>
+             </tr> 
+             <tr>
+                <td><b>Opening Budget (€) </b></td>
+                <td style="text-align:right;">{!budget.Opening_Budget__c}</td>
+                <td style="width:50%;"></td>
+                <td><b>Available Budget (€) </b></td>
+                <td style="text-align:right;">{!budget.Available__c}</td>  
+             </tr> 
+             <tr>
+                <td><b>Remaining Budget (€) </b></td>
+                <td style="text-align:right;">{!budget.Remaining__c}</td>
+                <td style="width:50%;"></td>
+                <td><b>Used Budget (€) </b></td>
+                <td style="text-align:right;">{!budget.Used__c}</td>
+             </tr>
+            </table> 
+        
+         <br/>
+        <br/>
+        <apex:pageBlock title="Notes">
+            {!budget.Notes__c}
+        </apex:pageBlock>
+        
+        <br/>
+        
+        <apex:pageBlock title="Transactions">
+            <outputpanel >
+                <apex:outputText rendered="{!kamOrders.size == 0}">No transactions to show!</apex:outputText>
+                <apex:pageBlockTable rendered="{!kamOrders.size > 0}" styleClass="table" style="font-size:12px !important;" value="{!kamOrders}" var="o">
+                    <apex:column headerValue="Order No." value="{!o.name}"/>
+                    <apex:column headerValue="Customer" value="{!o.Customer__c}"/>
+                    <apex:column headerValue="Status" value="{!o.Status__c}"/>
+                    <apex:column headerValue="Created On" value="{!o.CreatedDate}"/>   
+                    <apex:column style="width:5%;text-align:right;" headerValue="Total (€)" value="{!o.Total__c}"/>  
+                    <apex:column ><apex:commandButton action="{!URLFOR($Action.MOrder__c.View,o.Id)}" value="View" id="view" style="float:right;"/> </apex:column>
+                </apex:pageBlockTable>
+            </outputpanel>
+        </apex:pageBlock>
+        
+        <br/>
+        
+          <br/>    
+            <apex:commandButton value="Save" action="{!saveBudget}"/>   
+            <apex:commandButton value="Back" action="{!back}"/>        
+        </apex:form> 
+    </apex:pageBlock>
+</apex:page>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Birthday</fullName>
+        <default>false</default>
+        <label>Birthday</label>
+    </customValue>
+    <customValue>
+        <fullName>Inactivity</fullName>
+        <default>false</default>
+        <label>Inactivity</label>
+    </customValue>
+    <customValue>
+        <fullName>Introduction</fullName>
+        <default>false</default>
+        <label>Introduction</label>
+    </customValue>
+    <customValue>
+        <fullName>Review</fullName>
+        <default>false</default>
+        <label>Review</label>
+    </customValue>
+    <customValue>
+        <fullName>OffBoarding Review</fullName>
+        <default>false</default>
+        <label>OffBoarding Review</label>
+    </customValue>
+    <customValue>
+        <fullName>OffBoarding</fullName>
+        <default>false</default>
+        <label>OffBoarding</label>
+    </customValue>
+    <customValue>
+        <fullName>Anniversary</fullName>
+        <default>false</default>
+        <label>Anniversary</label>
+    </customValue>
+    <customValue>
+        <fullName>Churn</fullName>
+        <default>false</default>
+        <label>New Brand Registration</label>
+    </customValue>
+    <customValue>
+        <fullName>Campaigns</fullName>
+        <default>false</default>
+        <label>Campaigns</label>
+    </customValue>
+    <customValue>
+        <fullName>Big Winner</fullName>
+        <default>false</default>
+        <label>Big Winner</label>
+    </customValue>
+    <customValue>
+        <fullName>Other</fullName>
+        <default>false</default>
+        <label>Other</label>
+    </customValue>
+    <customValue>
+        <fullName>Dormancy</fullName>
+        <default>false</default>
+        <label>Dormancy</label>
+    </customValue>
+    <customValue>
+        <fullName>Failed Deposit</fullName>
+        <default>false</default>
+        <label>Failed Deposit</label>
+    </customValue>
+    <customValue>
+        <fullName>Failed Withdrawal</fullName>
+        <default>false</default>
+        <label>Failed Withdrawal</label>
+    </customValue>
+    <customValue>
+        <fullName>Failed Login</fullName>
+        <default>false</default>
+        <label>Failed Login</label>
+    </customValue>
+    <customValue>
+        <fullName>No Deposit</fullName>
+        <default>false</default>
+        <label>No Deposit</label>
+    </customValue>
+    <masterLabel>TaskCategories</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

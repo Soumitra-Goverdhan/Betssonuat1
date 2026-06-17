@@ -1,0 +1,33 @@
+<template>
+    <lightning-card title="Status Page" >
+        <div >
+            <lightning-layout multiple-rows="false">
+                <lightning-layout-item size="3" class="box custom-height" >
+                    <div class={accountStatusClass}>
+                       User Account Status:- <b>{userAccountStatus}</b></br>
+                       Last Updated: {statusUpdateDate}
+                    </div>
+                </lightning-layout-item>
+               
+                <lightning-layout-item size="3" class="box custom-height" >
+                    <div class={monthlySegmentClass}>
+                       Monthly Segment:- <b>{monthlySegment}</b></br>
+                       <div>Segment Last Updated:-{segmentUpdateDate}</div>
+                    </div>
+                </lightning-layout-item>
+        
+                <lightning-layout-item size="3" class="box custom-height" >
+                    <div class={contactMethodClass}>
+                       <b> {contactStatusMessage}</b>
+                    </div>
+                </lightning-layout-item>
+        
+                <lightning-layout-item size="3" class="box custom-height">
+                    <div class={contactMethodClass}>
+                        <p>Prefers Contact by:- </br><b>{contactMethodsDisplay}</b></p>
+                    </div>
+                </lightning-layout-item>
+            </lightning-layout>
+        </div>
+        </lightning-card>
+    </template>

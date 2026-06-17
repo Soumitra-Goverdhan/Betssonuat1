@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Multi_Latvian_Answer__c</fullName>
+    <externalId>false</externalId>
+    <label>Multi Latvian Answer</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Naudas atmaksa</fullName>
+                <default>false</default>
+                <label>Naudas atmaksa</label>
+            </value>
+            <value>
+                <fullName>Bezriska likmes</fullName>
+                <default>false</default>
+                <label>Bezriska likmes</label>
+            </value>
+            <value>
+                <fullName>Bezriska griezieni</fullName>
+                <default>false</default>
+                <label>Bezriska griezieni</label>
+            </value>
+            <value>
+                <fullName>Naudas atmaksa par apgrozījumu</fullName>
+                <default>false</default>
+                <label>Naudas atmaksa par apgrozījumu</label>
+            </value>
+            <value>
+                <fullName>Naudas atmaksa par zaudējumiem</fullName>
+                <default>false</default>
+                <label>Naudas atmaksa par zaudējumiem</label>
+            </value>
+            <value>
+                <fullName>Nedēļas piedāvājumi</fullName>
+                <default>false</default>
+                <label>Nedēļas piedāvājumi</label>
+            </value>
+            <value>
+                <fullName>Piekļuve jaunām spēlēm pirms vispārējās izlaišanas</fullName>
+                <default>false</default>
+                <label>Piekļuve jaunām spēlēm pirms vispārējās izlaišanas</label>
+            </value>
+            <value>
+                <fullName>Jaunākie tehnoloģiju sīkrīki un elektronika</fullName>
+                <default>false</default>
+                <label>Jaunākie tehnoloģiju sīkrīki un elektronika</label>
+            </value>
+            <value>
+                <fullName>Luksusa zīmolu preces</fullName>
+                <default>false</default>
+                <label>Luksusa zīmolu preces</label>
+            </value>
+            <value>
+                <fullName>Dāvanu kuponi (Amazon, smalki ēdināšanas restorāni, spa)</fullName>
+                <default>false</default>
+                <label>Dāvanu kuponi (Amazon, smalki ēdināšanas restorāni, spa)</label>
+            </value>
+            <value>
+                <fullName>Naudas atmaksa/Bezriska atlīdzības</fullName>
+                <default>false</default>
+                <label>Naudas atmaksa/Bezriska atlīdzības</label>
+            </value>
+            <value>
+                <fullName>Ātrs un kompetents klientu serviss</fullName>
+                <default>false</default>
+                <label>Ātrs un kompetents klientu serviss</label>
+            </value>
+            <value>
+                <fullName>Ātras iemaksas/izmaksas</fullName>
+                <default>false</default>
+                <label>Ātras iemaksas/izmaksas</label>
+            </value>
+            <value>
+                <fullName>Personalizētas atlīdzības un piedāvājumi</fullName>
+                <default>false</default>
+                <label>Personalizētas atlīdzības un piedāvājumi</label>
+            </value>
+            <value>
+                <fullName>Uzaicinājumi uz pasākumiem</fullName>
+                <default>false</default>
+                <label>Uzaicinājumi uz pasākumiem</label>
+            </value>
+            <value>
+                <fullName>Īpašs konta pārvaldnieks</fullName>
+                <default>false</default>
+                <label>Īpašs konta pārvaldnieks</label>
+            </value>
+            <value>
+                <fullName>Nelielas dāvanas</fullName>
+                <default>false</default>
+                <label>Nelielas dāvanas</label>
+            </value>
+            <value>
+                <fullName>Telefona zvans</fullName>
+                <default>false</default>
+                <label>Telefona zvans</label>
+            </value>
+            <value>
+                <fullName>E-pasts</fullName>
+                <default>false</default>
+                <label>E-pasts</label>
+            </value>
+            <value>
+                <fullName>SMS ziņa</fullName>
+                <default>false</default>
+                <label>SMS ziņa</label>
+            </value>
+            <value>
+                <fullName>0 – 25%</fullName>
+                <default>false</default>
+                <label>0 – 25%</label>
+            </value>
+            <value>
+                <fullName>25 – 50%</fullName>
+                <default>false</default>
+                <label>25 – 50%</label>
+            </value>
+            <value>
+                <fullName>50 – 75%</fullName>
+                <default>false</default>
+                <label>50 – 75%</label>
+            </value>
+            <value>
+                <fullName>75 - 100%</fullName>
+                <default>false</default>
+                <label>75 - 100%</label>
+            </value>
+            <value>
+                <fullName>Ātrums un metodes iemaksām/izmaksām</fullName>
+                <default>false</default>
+                <label>Ātrums un metodes iemaksām/izmaksām</label>
+            </value>
+            <value>
+                <fullName>Klientu servisa kvalitāte un ātrums</fullName>
+                <default>false</default>
+                <label>Klientu servisa kvalitāte un ātrums</label>
+            </value>
+            <value>
+                <fullName>Piedāvājumi un kampaņas</fullName>
+                <default>false</default>
+                <label>Piedāvājumi un kampaņas</label>
+            </value>
+            <value>
+                <fullName>Ekskluzīvas priekšrocības, piemēram, pasākumi un dāvanas</fullName>
+                <default>false</default>
+                <label>Ekskluzīvas priekšrocības, piemēram, pasākumi un dāvanas</label>
+            </value>
+            <value>
+                <fullName>Spēļu/tirgu klāsts un kvalitāte</fullName>
+                <default>false</default>
+                <label>Spēļu/tirgu klāsts un kvalitāte</label>
+            </value>
+            <value>
+                <fullName>Koncerti</fullName>
+                <default>false</default>
+                <label>Koncerti</label>
+            </value>
+            <value>
+                <fullName>Futbols</fullName>
+                <default>false</default>
+                <label>Futbols</label>
+            </value>
+            <value>
+                <fullName>Teniss</fullName>
+                <default>false</default>
+                <label>Teniss</label>
+            </value>
+            <value>
+                <fullName>Basketbols</fullName>
+                <default>false</default>
+                <label>Basketbols</label>
+            </value>
+            <value>
+                <fullName>Hokejs</fullName>
+                <default>false</default>
+                <label>Hokejs</label>
+            </value>
+            <value>
+                <fullName>Formula 1 Grand Prix</fullName>
+                <default>false</default>
+                <label>Formula 1 Grand Prix</label>
+            </value>
+            <value>
+                <fullName>Smalki ēdināšanas pasākumi</fullName>
+                <default>false</default>
+                <label>Smalki ēdināšanas pasākumi</label>
+            </value>
+            <value>
+                <fullName>Teātra vai VIP šovu pieredzes (piemēram, Cirque du Soleil)</fullName>
+                <default>false</default>
+                <label>Teātra vai VIP šovu pieredzes (piemēram, Cirque du Soleil)</label>
+            </value>
+            <value>
+                <fullName>Viesmīlības braucieni un pasākumi (piemēram, spa braucieni, nedēļas nogales braucieni, pilsētu braucieni)</fullName>
+                <default>false</default>
+                <label>Viesmīlības braucieni un pasākumi (piemēram, spa braucieni, nedēļas nogales braucieni, pilsētu braucieni)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Multi_Italian_Answer__c</fullName>
+    <externalId>false</externalId>
+    <label>Multi Italian Answer</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Bonus gratuiti</fullName>
+                <default>false</default>
+                <label>Bonus gratuiti</label>
+            </value>
+            <value>
+                <fullName>Scommesse gratuite</fullName>
+                <default>false</default>
+                <label>Scommesse gratuite</label>
+            </value>
+            <value>
+                <fullName>Giri gratuiti</fullName>
+                <default>false</default>
+                <label>Giri gratuiti</label>
+            </value>
+            <value>
+                <fullName>Bonus sulla ricarica</fullName>
+                <default>false</default>
+                <label>Bonus sulla ricarica</label>
+            </value>
+            <value>
+                <fullName>Tornei (classifiche con premi di alto valore)</fullName>
+                <default>false</default>
+                <label>Tornei (classifiche con premi di alto valore)</label>
+            </value>
+            <value>
+                <fullName>% offerte di Cashback</fullName>
+                <default>false</default>
+                <label>% offerte di Cashback</label>
+            </value>
+            <value>
+                <fullName>Accesso anticipato a nuovi giochi prima del lancio generale</fullName>
+                <default>false</default>
+                <label>Accesso anticipato a nuovi giochi prima del lancio generale</label>
+            </value>
+            <value>
+                <fullName>Dispositivi tecnologici ed elettronica di ultima generazione</fullName>
+                <default>false</default>
+                <label>Dispositivi tecnologici ed elettronica di ultima generazione</label>
+            </value>
+            <value>
+                <fullName>Merchandising di marchi di lusso</fullName>
+                <default>false</default>
+                <label>Merchandising di marchi di lusso</label>
+            </value>
+            <value>
+                <fullName>Buoni regalo (Amazon, ristoranti di alto livello, spa)</fullName>
+                <default>false</default>
+                <label>Buoni regalo (Amazon, ristoranti di alto livello, spa)</label>
+            </value>
+            <value>
+                <fullName>Bonus</fullName>
+                <default>false</default>
+                <label>Bonus</label>
+            </value>
+            <value>
+                <fullName>Servizio clienti veloce e competente</fullName>
+                <default>false</default>
+                <label>Servizio clienti veloce e competente</label>
+            </value>
+            <value>
+                <fullName>Depositi/prelievi rapidi</fullName>
+                <default>false</default>
+                <label>Depositi/prelievi rapidi</label>
+            </value>
+            <value>
+                <fullName>Premi e promozioni personalizzate</fullName>
+                <default>false</default>
+                <label>Premi e promozioni personalizzate</label>
+            </value>
+            <value>
+                <fullName>Inviti ad eventi</fullName>
+                <default>false</default>
+                <label>Inviti ad eventi</label>
+            </value>
+            <value>
+                <fullName>Account manager dedicato</fullName>
+                <default>false</default>
+                <label>Account manager dedicato</label>
+            </value>
+            <value>
+                <fullName>Regali occasionali</fullName>
+                <default>false</default>
+                <label>Regali occasionali</label>
+            </value>
+            <value>
+                <fullName>Chiamata telefonica</fullName>
+                <default>false</default>
+                <label>Chiamata telefonica</label>
+            </value>
+            <value>
+                <fullName>Email</fullName>
+                <default>false</default>
+                <label>Email</label>
+            </value>
+            <value>
+                <fullName>SMS/Messaggi</fullName>
+                <default>false</default>
+                <label>SMS/Messaggi</label>
+            </value>
+            <value>
+                <fullName>App di messaggistica</fullName>
+                <default>false</default>
+                <label>App di messaggistica</label>
+            </value>
+            <value>
+                <fullName>Velocità e metodi di deposito/prelievo</fullName>
+                <default>false</default>
+                <label>Velocità e metodi di deposito/prelievo</label>
+            </value>
+            <value>
+                <fullName>Qualità e velocità del servizio clienti</fullName>
+                <default>false</default>
+                <label>Qualità e velocità del servizio clienti</label>
+            </value>
+            <value>
+                <fullName>Bonus gratuiti e promozioni</fullName>
+                <default>false</default>
+                <label>Bonus gratuiti e promozioni</label>
+            </value>
+            <value>
+                <fullName>Vantaggi esclusivi come eventi e regali</fullName>
+                <default>false</default>
+                <label>Vantaggi esclusivi come eventi e regali</label>
+            </value>
+            <value>
+                <fullName>Varietà e qualità dei giochi</fullName>
+                <default>false</default>
+                <label>Varietà e qualità dei giochi</label>
+            </value>
+            <value>
+                <fullName>Concerti</fullName>
+                <default>false</default>
+                <label>Concerti</label>
+            </value>
+            <value>
+                <fullName>Calcio</fullName>
+                <default>false</default>
+                <label>Calcio</label>
+            </value>
+            <value>
+                <fullName>Tennis</fullName>
+                <default>false</default>
+                <label>Tennis</label>
+            </value>
+            <value>
+                <fullName>Basket</fullName>
+                <default>false</default>
+                <label>Basket</label>
+            </value>
+            <value>
+                <fullName>Hockey su ghiaccio</fullName>
+                <default>false</default>
+                <label>Hockey su ghiaccio</label>
+            </value>
+            <value>
+                <fullName>Gran Premio di Formula 1</fullName>
+                <default>false</default>
+                <label>Gran Premio di Formula 1</label>
+            </value>
+            <value>
+                <fullName>Eventi di alta cucina</fullName>
+                <default>false</default>
+                <label>Eventi di alta cucina</label>
+            </value>
+            <value>
+                <fullName>Esperienze teatrali o spettacoli VIP (es. Cirque du Soleil)</fullName>
+                <default>false</default>
+                <label>Esperienze teatrali o spettacoli VIP (es. Cirque du Soleil)</label>
+            </value>
+            <value>
+                <fullName>Eventi, viaggi con ospitalità (es. spa, viaggi nel weekend, city breaks)</fullName>
+                <default>false</default>
+                <label>Eventi, viaggi con ospitalità (es. spa, viaggi nel weekend, city breaks)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

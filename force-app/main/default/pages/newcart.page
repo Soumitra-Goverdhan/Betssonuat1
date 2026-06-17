@@ -1,0 +1,75 @@
+<apex:page standardController="Cart__c" extensions="cart" tabStyle="Cart__c"  standardStylesheets="true" showHeader="false">
+    <head>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"/>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.0/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    </head>
+    <apex:pageBlock title="Create New Cart">
+     <apex:form styleClass="form-horizontal"  style="font-size:12px !important;" id="newCart" >
+            <div class="form-group">
+                <label class="control-label col-sm-1" >Customer:</label>
+               <div class="col-sm-5">
+                    <apex:inputField onchange="callcontactChanged()" styleClass="form-control" style="display: inline !important; width:95%" value="{!cart.Customer__c}" id="cust"/>
+                    <apex:actionFunction action="{!contactChanged}" name="callcontactChanged" />
+                </div>
+            </div>
+            <div class="form-group">
+                <div style="display: {!IF(custadd==false,'none','block')}" >
+                    <label class="control-label col-sm-1" >Select Address to Use:</label> 
+                    <div class="col-sm-5">
+                        <apex:outputPanel id="ttt">
+                            <apex:selectRadio layout="pagedirection" value="{!cart.Shipping_Address__c}" >
+                                <apex:selectOption itemLabel=" Mailing Address : {!IF( customer.mailingstreet!='', customer.mailingstreet +',' ,'') + IF( customer.mailingCity!='', ' '+ customer.mailingCity,'') + IF( customer.mailingstate!='', ', '+ customer.mailingstate,'') + IF( customer.mailingPostalCode!='', ', '+ customer.mailingPostalCode,'') + IF( customer.mailingcountry!='', ', '+ customer.mailingcountry,'')}" itemValue="{!customer.mailingstreet + IF( customer.mailingCity!='', ', '+ customer.mailingCity,'') + IF( customer.mailingstate!='', ', '+ customer.mailingstate,'') + IF( customer.mailingPostalCode!='', ', '+ customer.mailingPostalCode,'') + IF( customer.mailingcountry!='', ', '+ customer.mailingcountry,'')}" /> 
+                                <apex:selectOption ItemLabel=" Other Address: " itemValue="{!IF( customer.otherstreet!='', customer.otherstreet+', ','') + IF( customer.otherCity!='', ' '+ customer.otherCity,'') + IF( customer.otherstate!='', ', '+ customer.otherstate,'') + IF( customer.otherPostalCode!='', ', '+ customer.otherPostalCode,'') + IF( customer.othercountry!='', ', '+ customer.othercountry,'')}" />
+                            </apex:selectRadio>
+                        </apex:outputPanel>
+                        <apex:outputpanel id="aaa" style="display:block;">
+                            <div class="form-group">
+                                <label class="control-label col-sm-2" >Street</label>
+                                <div class="col-sm-5">
+                                    <apex:inputField value="{!customer.otherstreet}"><apex:actionSupport event="onchange" reRender="ttt" /></apex:inputField> 
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label col-sm-2" >City</label>
+                                <div class="col-sm-5">
+                                    <apex:inputField value="{!customer.othercity}" ><apex:actionSupport event="onchange" reRender="ttt" /></apex:inputField>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label col-sm-2" >Zip/ Postal Code</label>
+                                <div class="col-sm-5">
+                                    <apex:inputField value="{!customer.otherpostalcode}" ><apex:actionSupport event="onchange" reRender="ttt" /></apex:inputField>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label col-sm-2" >State/Province</label>
+                                <div class="col-sm-5">
+                                    <apex:inputField value="{!customer.otherstate}" ><apex:actionSupport event="onchange" reRender="ttt" /></apex:inputField>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label col-sm-2" >Country</label>
+                                <div class="col-sm-5">
+                                    <apex:inputField value="{!customer.othercountry}" ><apex:actionSupport event="onchange" reRender="ttt" /></apex:inputField>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="control-label col-sm-2" ></label>
+                                <div class="col-sm-5">
+                                    <apex:inputCheckbox value="{!overwrite}" /> Overwrite Other Address
+                                </div>
+                            </div>
+                        </apex:outputpanel>
+                    </div>
+                </div>
+            </div>
+            <div class="form-group">
+                <div class="control-label col-sm-6">
+                    <div style="color:red;">{!errormsg}</div>
+                    <apex:commandButton styleClass=" btn btn-primary" action="{!saveCart}" value="Save"/>
+                </div>
+            </div>
+        </apex:form>
+    </apex:pageBlock>
+</apex:page>

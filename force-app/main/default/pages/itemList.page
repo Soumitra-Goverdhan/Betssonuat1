@@ -1,0 +1,71 @@
+<apex:page standardController="Item__c" extensions="itemList" >
+    <head>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"/>
+    </head>   
+    <script>
+    function tabTwo(){
+        var b = document.getElementById('Inactive');
+        b.style.display = 'block';
+        var a = document.getElementById('Active');
+        a.style.display = 'none';
+        return false;
+    }
+    function tabOne(){
+        var b = document.getElementById('Active');
+        b.style.display = 'block';
+        var a = document.getElementById('Inactive');
+        a.style.display = 'none';
+        return false;
+    }
+    </script>
+    <apex:pageBlock title="Inventory View">
+       
+        <apex:form style="display:inline-flex; float:right;">
+            <div style="color:red;">{!errormsg} &nbsp;&nbsp;</div>
+            <apex:inputFile value="{!csv}" filename="{!csvName}" style="width:200px;" /> <apex:commandButton action="{!importItemsFromCSV}" value="Import" />
+             
+        </apex:form><br/><br/>
+        <apex:form >
+            <apex:commandButton style="float:right;" action="/apex/item" value="Create New Item" id="create"/>  <br/>
+            <apex:commandButton rerender="@none" value="Active" onclick="tabOne();" />
+            <apex:commandButton rerender="@none" value="Inactive" onclick="tabTwo();" />           
+        </apex:form>
+        
+        <div id="Active">
+            <apex:pageBlockTable styleClass="table" style="font-size:12px !important;" value="{!activeItems}" var="i">
+                <apex:column headerValue="Image"><apex:image style="height:40px; width:40px;" url="/servlet/servlet.FileDownload?file={!i.Image__c}"/></apex:column>
+                <apex:column headerValue="Model No." value="{!i.Model_Number__c}"/>
+                <apex:column headerValue="Type" value="{!i.Item_Type__c}"/>
+                <apex:column headerValue="Brand" value="{!i.Brand__c}"/>
+                <apex:column headerValue="Country" value="{!i.Country__c}"/>
+                <apex:column headerValue="Colour" value="{!i.Colour__c}"/>
+                <apex:column headerValue="Size" value="{!i.Size__c}"/>
+                <apex:column headerValue="Expiry Date" value="{!i.Expiry_Date__c}"/>
+                <apex:column headerValue="In-Hand Qty." value="{!i.Quantity__c}"/>
+                <apex:column headerValue="Available Qty." value="{!i.AvailableQty__c}"/>
+                <apex:column headerValue="Order Qty." value="{!i.ReOrder_Quantity__c}"/>
+                <apex:column headerValue=""><apex:form ><apex:commandButton action="/apex/item?Id={!i.Id}" value="Edit" id="edit" style="float:right;"/> </apex:form></apex:column>
+            </apex:pageBlockTable>
+            <apex:form > <apex:commandButton style="float:right;" action="{!updateStockLevels}" value="Update Stock Levels" /></apex:form><br/><br/><br/>
+        </div>
+        
+        <div id="Inactive" style="display:none;">
+            <apex:pageBlockTable styleClass="table" style="font-size:12px !important;" value="{!inactiveItems}" var="i">
+                <apex:column headerValue="Image"><apex:image style="height:40px; width:40px;" url="/servlet/servlet.FileDownload?file={!i.Image__c}"/></apex:column>
+                <apex:column headerValue="Model No." value="{!i.Model_Number__c}"/>
+                <apex:column headerValue="Type" value="{!i.Item_Type__c}"/>
+                <apex:column headerValue="Brand" value="{!i.Brand__c}"/>
+                <apex:column headerValue="Country" value="{!i.Country__c}"/>
+                <apex:column headerValue="Colour" value="{!i.Colour__c}"/>
+                <apex:column headerValue="Size" value="{!i.Size__c}"/>
+                <apex:column headerValue="Expiry Date" value="{!i.Expiry_Date__c}"/>
+                <apex:column headerValue="In-Hand Qty." value="{!i.Quantity__c}"/>
+                <apex:column headerValue="Available Qty." value="{!i.AvailableQty__c}"/>
+                <apex:column headerValue="Order Qty." value="{!i.ReOrder_Quantity__c}"/>
+                <apex:column headerValue=""><apex:form ><apex:commandButton action="/apex/item?Id={!i.Id}" style="float:right;" value="Edit" id="edit"/> </apex:form></apex:column>
+            </apex:pageBlockTable>
+        </div>
+        
+    </apex:pageBlock>
+    
+</apex:page>

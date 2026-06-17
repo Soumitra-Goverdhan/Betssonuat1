@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Exclude_VIP_DM__c</fullName>
+    <externalId>false</externalId>
+    <formula>Profile_Exclusion_Rules__r.Exclude_VIP_Diamond_Customers__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Exclude VIP Diamond</label>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

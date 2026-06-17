@@ -1,0 +1,122 @@
+<apex:page standardController="Item__c" standardStylesheets="true" extensions="itemAttachment"  showHeader="false" tabStyle="Item__c"  >
+    <head>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"/>
+    </head>
+    <script>
+    function typechange(obj)
+    {
+        var b = document.getElementById('confectionery');
+        var a = document.getElementById('clothing');
+        if(obj.value=='Clothing')
+        {
+            a.style.display = 'block';
+            b.style.display = 'none';
+        }
+        else if(obj.value=='Confectionery')
+        {
+            a.style.display = 'none';
+            b.style.display = 'block';
+        }
+        else
+        {
+            a.style.display = 'none';
+            b.style.display = 'none';
+        }
+    }
+    </script>
+    <apex:pageBlock title="Item Details">
+        <apex:form styleClass="form-horizontal"  style="font-size:12px !important;" id="newItem" >
+            <div class="form-group">
+                <label class="control-label col-sm-1" for="modNo">Model Number:</label>
+                <div class="col-sm-2">
+                    <apex:inputField styleClass="form-control" value="{!it.Model_Number__c}" id="modNo"/>
+                </div>
+                <label class="control-label col-sm-1" for="brand">Brand:</label>
+                <div class="col-sm-2">
+                    <apex:inputField styleClass="form-control" style="display: inline !important; width:85%"  value="{!it.Brand__c}" id="brand"/>
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="control-label col-sm-1" for="price">Price:</label>
+                <div class="col-sm-2">
+                    <apex:inputField styleClass="form-control" value="{!it.Price__c}" id="price"/>
+                </div>
+                <label class="control-label col-sm-1" for="country">Country:</label>
+                <div class="col-sm-2">
+                    <apex:inputField styleClass="form-control" style="display: inline !important; width:85%"  value="{!it.Country__c}" id="country"/>
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="control-label col-sm-1" for="type">Type:</label>
+                <div class="col-sm-2">
+                    <apex:inputField styleClass="form-control" value="{!it.Item_Type__c}" style="display: inline !important; width:85%" id="type"  onChange="typechange(this);"/>
+                </div>
+                <label class="control-label col-sm-1" for="category">Category:</label>
+                <div class="col-sm-2">
+                    <apex:inputField styleClass="form-control" value="{!it.Category__c}" id="category"/>
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="control-label col-sm-1" for="desc">Description:</label>
+                <div class="col-sm-5">
+                    <apex:inputField styleClass="form-control" value="{!it.Name}" id="name"/>
+                </div>
+            </div> 
+            <div class="form-group" style="display: {!IF(it.Image__c==null,"none","block")}">
+                <label class="control-label col-sm-1" for="img">Image:</label>
+                <div class="col-sm-5">
+                    <apex:image url="/servlet/servlet.FileDownload?file={!it.Image__c}" style="height:100px; width:100px;"/>
+                </div>
+            </div> 
+            <div class="form-group" style="display: {!IF(it.Image__c==null,"block","none")}">
+                <label class="control-label col-sm-1" for="img">Image:</label>
+                <div class="col-sm-5">
+                    <apex:inputFile value="{!attachment.body}" styleClass="form-control" filename="{!attachment.name}" id="img"/>
+                </div>
+            </div> 
+            <div id="confectionery" class="form-group" style="display: {!IF(it.type__c=='Confectionery', 'block', 'none')}">
+                <label class="control-label col-sm-1" for="expiry">Expiry Date:</label>
+                <div class="col-sm-2">
+                    <apex:inputField styleClass="form-control" style="width:100% !important;" value="{!it.Expiry_Date__c}" id="expiry"/>
+                </div>
+            </div> 
+            <div id="clothing" class="form-group" style="display: {!IF(it.type__c=='Clothing', 'block', 'none')}">
+                <label class="control-label col-sm-1" for="size">Size:</label>
+                <div class="col-sm-2">
+                    <apex:inputField styleClass="form-control" value="{!it.Size__c}" id="size"/>
+                </div>
+                <label class="control-label col-sm-1" for="Colour">Colour:</label>
+                <div class="col-sm-2">
+                    <apex:inputField styleClass="form-control" value="{!it.Colour__c}" id="colour"/>
+                </div>
+            </div> 
+            <div class="form-group">
+                <label class="control-label col-sm-1" for="supplier">Supplier:</label>
+                <div class="col-sm-2">
+                    <apex:inputField styleClass="form-control" style="display: inline !important; width:85%" value="{!it.Supplier__c}" id="supplier"/>
+                </div>
+                <label class="control-label col-sm-1" for="minlevel">Min. Order Level:</label>
+                <div class="col-sm-2">
+                    <apex:inputField styleClass="form-control" value="{!it.Minimum_Level__c}" id="minlevel"/>
+                </div>
+            </div> 
+            <div class="form-group">
+                <label class="control-label col-sm-1" for="active">Active:</label>
+                <div class="col-sm-2">
+                    <apex:inputField value="{!it.Active__c}" id="active"/>
+                </div>
+                <label class="control-label col-sm-1" for="reorder">Order Qty.:</label>
+                <div class="col-sm-2">
+                    <apex:inputField styleClass="form-control" value="{!it.ReOrder_Quantity__c}" id="reorder"/>
+                </div>
+            </div>
+            <div class="form-group">
+                <div class="control-label col-sm-6">
+                    <apex:commandButton styleClass=" btn btn-primary" action="{!saveItem}" value="Save"/>
+                    <apex:commandButton styleClass=" btn btn-primary" action="{!saveAndNewItem}" value="Save and New"/>
+                    <apex:commandButton styleClass=" btn btn-primary" action="{!cancelItem}" immediate="true"  value="Cancel"/>
+                </div>
+            </div>
+        </apex:form>
+    </apex:pageBlock>
+</apex:page>

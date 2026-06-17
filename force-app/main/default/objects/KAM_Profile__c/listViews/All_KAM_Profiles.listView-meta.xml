@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All_KAM_Profiles</fullName>
+    <columns>NAME</columns>
+    <columns>KAM__c</columns>
+    <columns>Manage_VIP_Diamonds_Customers__c</columns>
+    <columns>Manage_VIP_Key_Account_Customers__c</columns>
+    <columns>Brand__c</columns>
+    <columns>Country__c</columns>
+    <columns>Start_Date__c</columns>
+    <columns>Owner_Unavailable__c</columns>
+    <columns>Manage_VIP_Customers__c</columns>
+    <columns>CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>RECORDTYPE</field>
+        <operation>equals</operation>
+        <value>KAM_Profile__c.KAM_Profile</value>
+    </filters>
+    <filters>
+        <field>Country__c</field>
+        <operation>equals</operation>
+        <value>Lithuania</value>
+    </filters>
+    <label>All KAM Profiles</label>
+</ListView>

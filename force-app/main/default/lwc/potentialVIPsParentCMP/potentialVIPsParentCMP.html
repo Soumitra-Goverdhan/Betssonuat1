@@ -1,0 +1,180 @@
+<template>
+    <lightning-layout multiple-rows="true">
+        <lightning-layout-item size="4" >
+            <div class="slds-m-around_medium">
+<lightning-record-picker
+label="Select a KAM"
+placeholder="Search..."
+object-api-name="User"
+value={initialValue}
+onchange={handleChange}
+></lightning-record-picker>
+</div>
+</lightning-layout-item>
+<lightning-layout-item size="6" ></lightning-layout-item>
+<lightning-layout-item size="2" >
+    <div class="slds-m-around_medium slds-p-bottom_medium">
+    <lightning-button variant="brand-outline" label="Bulk Update Owner" onclick={openMassUpdateModal} class="slds-m-left_x-small"></lightning-button>
+
+</div>
+</lightning-layout-item>
+        <lightning-layout-item size="6" >
+            <lightning-card >
+                <h3 slot="title">NEW PVIPs({paginatedContacts.length}/{contacts1.length})</h3>
+                <div class="slds-m-around_medium">
+    <lightning-datatable
+        key-field="Id"
+        data={paginatedContacts}
+        columns={columnsNewPVIPs}
+        onrowaction={callRowAction}
+        onrowselection={handleRowSelection}  
+        selected-rows={selectedRows}>
+    </lightning-datatable>
+</div>
+<!-- Pagination Controls -->
+<div class="slds-m-around_medium slds-align_absolute-center">
+    <lightning-button label="Previous" onclick={handlePrevious} disabled={isFirstPage}></lightning-button>
+    <span class="slds-m-horizontal_small">Page {pageNumber} of {totalPages}</span>
+    <lightning-button label="Next" onclick={handleNext} disabled={isLastPage}></lightning-button>
+</div>
+</lightning-card >
+</lightning-layout-item>
+<lightning-layout-item size="6" >
+<lightning-card > <h3 slot="title">REVIEWED PVIPs</h3>
+    <div class="slds-m-around_medium">
+    <lightning-datatable
+        key-field="Id"
+        data={contacts2}
+        columns={columnsReviewedPVIPs}
+        hide-checkbox-column="true"
+        onrowaction={callRowAction}>
+    </lightning-datatable>
+</div>
+</lightning-card>
+</lightning-layout-item>
+</lightning-layout>
+
+
+
+
+<template if:true={isOpen}>
+     
+    <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true" aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open">
+        <div class="slds-modal__container">
+           
+           <!--Header part of the Modal-->
+            <header class="slds-modal__header">
+                <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse" title="Close" onclick={hideModal}>
+                    <lightning-icon icon-name="utility:close"
+                        alternative-text="close" 
+                        variant="inverse"
+                        size="small" ></lightning-icon>
+                    <span class="slds-assistive-text">Close</span>
+                </button>
+                <h2 id="modal-heading-01" class="slds-text-heading_medium slds-hyphenate">PVIP Review Form</h2>
+            </header>
+            <!--Header part of the Modal Ends-->
+
+            <!--Body part of the Modal-->
+            <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-2">
+              
+               
+                <lightning-record-edit-form
+                    record-id={recId}
+                    object-api-name="Contact"
+                    onerror={handleError} 
+                >
+                <lightning-messages> </lightning-messages>
+                <lightning-output-field field-name="Control_Panel_Link__c"></lightning-output-field>
+                    <div class="slds-grid">
+                        <div class="slds-col slds-size_1-of-4">
+                            
+                            <lightning-input-field field-name="KYCd__c"  name="chkbox1" > </lightning-input-field>
+                            <h1></h1><br>
+                            <h1></h1><br>
+                            <h1></h1>
+                            <lightning-input-field field-name="Rewards__c" name="chkbox2" > </lightning-input-field>
+                            <h1></h1><br>
+                            <h1></h1>
+                            <lightning-input-field field-name="Account_status_Limited_action__c" name="chkbox3" > </lightning-input-field>
+                            <h1></h1><br>
+                            <h1></h1>
+                            <lightning-input-field field-name="KAM_contact__c" name="chkbox4" > </lightning-input-field>
+                        </div>
+                        <div class="slds-col slds-size_3-of-4">
+                            <lightning-input-field field-name="KYC_Comments__c"> </lightning-input-field> 
+                            <lightning-input-field field-name="Rewards_Comments__c"> </lightning-input-field>
+                            <lightning-input-field field-name="Account_status_Limited_action_Comments__c"> </lightning-input-field>
+                            <lightning-input-field field-name="KAM_Contact_Comments__c"> </lightning-input-field>
+                        </div>
+                    </div>
+                </lightning-record-edit-form>
+           
+ 
+            </div>
+            <!--Body part of the Modal ends-->
+    
+            <!--Footer part of the Modal-->
+            <footer class="slds-modal__footer">
+                <button class="slds-button slds-button_neutral" onclick={hideModal} title="Cancel">Cancel</button>
+                <button class="slds-button slds-button_brand" onclick={savenSubmit} type="submit" title="OK">Save & Submit</button>
+             
+            </footer>
+            <!--Footer part of the Modal-->
+        </div>
+    </section>
+
+    <!-- This is the dark background that you can see behind the popup-->
+    <div class="slds-backdrop slds-backdrop_open">
+
+    </div>
+</template>
+<template if:true={isOpen1}>
+     
+    <section role="dialog" tabindex="-1" aria-labelledby="modal-heading-01" aria-modal="true" aria-describedby="modal-content-id-1" class="slds-modal slds-fade-in-open">
+        <div class="slds-modal__container">
+           
+           <!--Header part of the Modal-->
+            <header class="slds-modal__header">
+                <button class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse" title="Close" onclick={hideModal1}>
+                    <lightning-icon icon-name="utility:close"
+                        alternative-text="close" 
+                        variant="inverse"
+                        size="small" ></lightning-icon>
+                    <span class="slds-assistive-text">Close</span>
+                </button>
+                <h2 id="modal-heading-02" class="slds-text-heading_medium slds-hyphenate">PVIP Owner Change</h2>
+            </header>
+            <!--Header part of the Modal Ends-->
+
+            <!--Body part of the Modal-->
+            <div class="slds-modal__content slds-p-around_medium" id="modal-content-id-1">
+             <h6>You have selected {selectedRecords.length} record/s</h6>
+                <lightning-record-picker
+                label="Select a KAM who should own these record/s"
+                placeholder="Search..."
+                object-api-name="User"
+                value={initialValue}
+                onchange={handleChange1}
+                ></lightning-record-picker>
+                
+            </div>
+            <!--Body part of the Modal ends-->
+    
+            <!--Footer part of the Modal-->
+            <footer class="slds-modal__footer">
+                
+                <button class="slds-button slds-button_neutral" onclick={hideModal1} title="Cancel">Cancel</button>
+                <button class="slds-button slds-button_brand" onclick={savePVIPs} type="submit" title="OK">Save</button>
+             
+            </footer>
+            <!--Footer part of the Modal-->
+        </div>
+    </section>
+
+    <!-- This is the dark background that you can see behind the popup-->
+    <div class="slds-backdrop slds-backdrop_open">
+
+    </div>
+</template>
+</template>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Football</fullName>
+        <default>false</default>
+        <label>Football</label>
+    </customValue>
+    <customValue>
+        <fullName>Ice Hockey</fullName>
+        <default>false</default>
+        <label>Ice Hockey</label>
+    </customValue>
+    <customValue>
+        <fullName>Squash</fullName>
+        <default>false</default>
+        <label>Squash</label>
+    </customValue>
+    <customValue>
+        <fullName>Tennis</fullName>
+        <default>false</default>
+        <label>Tennis</label>
+    </customValue>
+    <customValue>
+        <fullName>American Football</fullName>
+        <default>false</default>
+        <label>American Football</label>
+    </customValue>
+    <customValue>
+        <fullName>Baseball</fullName>
+        <default>false</default>
+        <label>Baseball</label>
+    </customValue>
+    <customValue>
+        <fullName>Basketball</fullName>
+        <default>false</default>
+        <label>Basketball</label>
+    </customValue>
+    <customValue>
+        <fullName>Hockey</fullName>
+        <default>false</default>
+        <label>Hockey</label>
+    </customValue>
+    <customValue>
+        <fullName>F1</fullName>
+        <default>false</default>
+        <label>F1</label>
+    </customValue>
+    <customValue>
+        <fullName>Horse Racing</fullName>
+        <default>false</default>
+        <label>Horse Racing</label>
+    </customValue>
+    <customValue>
+        <fullName>Biathlon</fullName>
+        <default>false</default>
+        <label>Biathlon</label>
+    </customValue>
+    <customValue>
+        <fullName>Trotting</fullName>
+        <default>false</default>
+        <label>Trotting</label>
+    </customValue>
+    <customValue>
+        <fullName>MMA</fullName>
+        <default>false</default>
+        <label>MMA</label>
+    </customValue>
+    <customValue>
+        <fullName>Floorball</fullName>
+        <default>false</default>
+        <label>Floorball</label>
+    </customValue>
+    <customValue>
+        <fullName>Badminton</fullName>
+        <default>false</default>
+        <label>Badminton</label>
+    </customValue>
+    <customValue>
+        <fullName>Bandy</fullName>
+        <default>false</default>
+        <label>Bandy</label>
+    </customValue>
+    <customValue>
+        <fullName>Beach Soccer</fullName>
+        <default>false</default>
+        <label>Beach Soccer</label>
+    </customValue>
+    <customValue>
+        <fullName>Boxing</fullName>
+        <default>false</default>
+        <label>Boxing</label>
+    </customValue>
+    <customValue>
+        <fullName>Cricket</fullName>
+        <default>false</default>
+        <label>Cricket</label>
+    </customValue>
+    <customValue>
+        <fullName>Cycling</fullName>
+        <default>false</default>
+        <label>Cycling</label>
+    </customValue>
+    <customValue>
+        <fullName>Darts</fullName>
+        <default>false</default>
+        <label>Darts</label>
+    </customValue>
+    <customValue>
+        <fullName>eSports</fullName>
+        <default>false</default>
+        <label>eSports</label>
+    </customValue>
+    <customValue>
+        <fullName>Handball</fullName>
+        <default>false</default>
+        <label>Handball</label>
+    </customValue>
+    <customValue>
+        <fullName>Golf</fullName>
+        <default>false</default>
+        <label>Golf</label>
+    </customValue>
+    <customValue>
+        <fullName>Motorbikes</fullName>
+        <default>false</default>
+        <label>Motorbikes</label>
+    </customValue>
+    <customValue>
+        <fullName>Padel</fullName>
+        <default>false</default>
+        <label>Padel</label>
+    </customValue>
+    <customValue>
+        <fullName>Rugby League</fullName>
+        <default>false</default>
+        <label>Rugby League</label>
+    </customValue>
+    <customValue>
+        <fullName>Rugby Union</fullName>
+        <default>false</default>
+        <label>Rugby Union</label>
+    </customValue>
+    <customValue>
+        <fullName>Snooker</fullName>
+        <default>false</default>
+        <label>Snooker</label>
+    </customValue>
+    <customValue>
+        <fullName>Speedway</fullName>
+        <default>false</default>
+        <label>Speedway</label>
+    </customValue>
+    <customValue>
+        <fullName>Volleyball</fullName>
+        <default>false</default>
+        <label>Volleyball</label>
+    </customValue>
+    <customValue>
+        <fullName>Yachting</fullName>
+        <default>false</default>
+        <label>Yachting</label>
+    </customValue>
+    <customValue>
+        <fullName>Table Tennis</fullName>
+        <default>false</default>
+        <label>Table Tennis</label>
+    </customValue>
+    <masterLabel>Sport Categories</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

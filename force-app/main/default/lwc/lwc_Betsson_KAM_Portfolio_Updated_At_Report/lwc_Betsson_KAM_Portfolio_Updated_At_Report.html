@@ -1,0 +1,47 @@
+<template>
+    <lightning-card title="KAM Portfolio Updated Summary">
+
+        <div class="slds-p-around_medium">
+
+            <div class="slds-grid slds-gutters">
+
+                <!-- LEFT: Donut Chart (50%) -->
+                <div class="slds-col slds-size_1-of-2">
+                    <div class="chart-container">
+                        <canvas class="donutChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- RIGHT: Summary Block (50%) -->
+                <div class="slds-col slds-size_1-of-2">
+                    <div class="summary-block">
+
+                        <div class="summary-row">
+                            <div class="summary-label">Filled / Total</div>
+                            <div class="summary-value">{summary.filled}/{summary.total}</div>
+                        </div>
+
+                        <div class="summary-row">
+                            <div class="summary-label">Filled %</div>
+                            <div class="summary-value">{summary.percentFilledFormatted}%</div>
+                        </div>
+
+                        <div class="summary-row">
+                            <div class="summary-label">Empty / Total</div>
+                            <div class="summary-value">{summary.empty}/{summary.total}</div>
+                        </div>
+
+                        <div class="summary-row">
+                            <div class="summary-label">Empty %</div>
+                            <div class="summary-value">{summary.percentEmptyFormatted}%</div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </lightning-card>
+</template>

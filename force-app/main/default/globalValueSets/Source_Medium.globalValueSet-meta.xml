@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>ApexClass</fullName>
+        <default>false</default>
+        <label>ApexClass</label>
+    </customValue>
+    <customValue>
+        <fullName>API</fullName>
+        <default>false</default>
+        <label>API</label>
+    </customValue>
+    <customValue>
+        <fullName>Workflow</fullName>
+        <default>false</default>
+        <label>Workflow</label>
+    </customValue>
+    <customValue>
+        <fullName>Manual</fullName>
+        <default>false</default>
+        <label>Manual</label>
+    </customValue>
+    <masterLabel>Source Medium</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

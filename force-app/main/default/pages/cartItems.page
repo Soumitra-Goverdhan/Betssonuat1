@@ -1,0 +1,76 @@
+<apex:page standardController="Cart__c" extensions="cartItems" > <!-- lightningStylesheets="true"-->
+    <head>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"/>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.0/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    </head>  
+    <apex:pageBlock title="Cart">
+        <apex:pageblocksection >
+            <apex:pageBlockSectionItem >
+                <table >
+                    <tr><td style="text-align:left; font-weight:bold;">KAM Name: </td><td style="text-align:left;">{!c.KAM__r.name}</td></tr>
+                    <tr><td style="text-align:left; font-weight:bold;">Customer Name: </td><td style="text-align:left;">{!c.customer__r.Name}</td></tr>
+                    <tr><td style="text-align:left; font-weight:bold;">Shipping Address: </td><td style="text-align:left;">{!c.Shipping_Address__c}</td></tr>
+                </table>
+            </apex:pageBlockSectionItem>
+            <apex:pageBlockSectionItem >
+               <apex:outputpanel id="budget">
+                    <span style="float:right;"><b>Available Budget:</b>&nbsp;&nbsp; 
+                  	 <apex:outputText value="{0, number, ###,##0.00}" id="availablebudget" >
+                                €<apex:param value="{!budgetAvail}"/>
+                            </apex:outputText>
+                   </span><br/>
+                </apex:outputpanel>
+            </apex:pageBlockSectionItem>
+            
+        </apex:pageblocksection><hr/>
+        <apex:outputPanel id="cit">
+            <apex:form >
+                <apex:pageBlockTable styleClass="table" style="font-size:12px !important;" value="{!cartItems}" var="i">
+                    
+                    <apex:column style="width:10%;" headerValue="Image"><apex:image style="height:40px; width:40px;" url="/servlet/servlet.FileDownload?file={!i.item__r.Image__c}"/></apex:column>
+                    <apex:column headerValue="Model No." value="{!i.Item__r.Model_Number__c}"/>
+                    <apex:column headerValue="Description." value="{!i.Item__r.Name}"/>
+                    <apex:column style="width:10%;" headerValue="Quantity" >
+                        <apex:inputField value="{!i.Quantity__c }" id="q"/>
+                    </apex:column> 
+                    <apex:column style="width:10%;" headerValue="Unit Price" value="€{!i.item__r.Price__c}">
+                      <apex:facet name="footer"><br/><br/>Total:</apex:facet>
+                    </apex:column>   
+                    <apex:column style="width:10%;" headerValue="Price" >€{!i.Quantity__c  * i.item__r.Price__c}
+                          <apex:facet name="footer"><br/><br/>€{!totalPrice} </apex:facet>
+                    </apex:column>
+                    <apex:column style="width:10%;">
+                        <apex:commandButton style="display: {!IF(c.Status__c=='Submitted','none','inline')}; float:right;" action="{!changeQty}" value="Update" rerender="cit, budget" >
+                            <apex:param name="citem" value="{!i.id}" assignTo="{!citem}" />
+                        </apex:commandButton>
+                        <apex:commandButton style="display: {!IF(c.Status__c=='Submitted','none','inline')}; float:right;" action="{!removeItem}" value="Remove" rerender="budget,cit " >
+                            <apex:param name="citem" value="{!i.id}" assignTo="{!citem}" />
+                        </apex:commandButton>
+                    </apex:column>
+                    
+                    
+                </apex:pageBlockTable></apex:form>
+            <hr/>
+            <table style="float:right;" >
+                <tr>
+                   <td></td>
+                <td></td>
+                <td>
+                    <apex:form ><apex:commandButton style="display: {!IF(c.Status__c=='Submitted','none','inline')}; " action="/apex/ProductCatalogue?Id={!c.Id}" value="< Go to Catalogue" id="catalogue"/> </apex:form>
+				</td>
+
+                <td>     
+                    <apex:form ><apex:commandButton style="display: {!IF(AND(c.Status__c!='Submitted', OR(setting.MerchApproval__c==true, totalPrice >= setting.approvalTreshold__c)),'inline','none')}; " action="{!createOrder}" value="Send for Approval" id="submit"/> </apex:form>
+					<apex:form ><apex:commandButton style="display: {!IF(AND(c.Status__c!='Submitted', setting.MerchApproval__c==false, totalPrice < setting.approvalTreshold__c),'inline','none')}; " action="{!createApprovedOrder}" value="Create Order" id="submit"/> </apex:form>
+
+                </td>
+            </tr>
+                
+            </table><br/><br/><br/><div style="color:red;float:right;">{!errormsg}</div><br/><br/>
+        </apex:outputPanel>
+    </apex:pageBlock>
+    
+    
+    
+</apex:page>

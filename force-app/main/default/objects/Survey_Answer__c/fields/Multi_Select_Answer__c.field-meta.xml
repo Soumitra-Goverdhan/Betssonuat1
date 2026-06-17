@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Multi_Select_Answer__c</fullName>
+    <externalId>false</externalId>
+    <label>Multi Select Answer</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Free bonuses</fullName>
+                <default>false</default>
+                <label>Free bonuses</label>
+            </value>
+            <value>
+                <fullName>Free bets</fullName>
+                <default>false</default>
+                <label>Free bets</label>
+            </value>
+            <value>
+                <fullName>Free spins</fullName>
+                <default>false</default>
+                <label>Free spins</label>
+            </value>
+            <value>
+                <fullName>Cash spins</fullName>
+                <default>false</default>
+                <label>Cash spins</label>
+            </value>
+            <value>
+                <fullName>Deposit bonuses</fullName>
+                <default>false</default>
+                <label>Deposit bonuses</label>
+            </value>
+            <value>
+                <fullName>VIP Tournaments (Leaderboards with high-value prizes)</fullName>
+                <default>false</default>
+                <label>VIP Tournaments (Leaderboards with high-value prizes)</label>
+            </value>
+            <value>
+                <fullName>Open Tournaments</fullName>
+                <default>false</default>
+                <label>Open Tournaments</label>
+            </value>
+            <value>
+                <fullName>VIP Boosted odds</fullName>
+                <default>false</default>
+                <label>VIP Boosted odds</label>
+            </value>
+            <value>
+                <fullName>% Win boost</fullName>
+                <default>false</default>
+                <label>% Win boost</label>
+            </value>
+            <value>
+                <fullName>% Cashback offers</fullName>
+                <default>false</default>
+                <label>% Cashback offers</label>
+            </value>
+            <value>
+                <fullName>Access to new games before general release</fullName>
+                <default>false</default>
+                <label>Access to new games before general release</label>
+            </value>
+            <value>
+                <fullName>VIP offers for Live-casino</fullName>
+                <default>false</default>
+                <label>VIP offers for Live-casino</label>
+            </value>
+            <value>
+                <fullName>Latest tech gadgets &amp; electronics</fullName>
+                <default>false</default>
+                <label>Latest tech gadgets &amp; electronics</label>
+            </value>
+            <value>
+                <fullName>Luxury brand merchandise</fullName>
+                <default>false</default>
+                <label>Luxury brand merchandise</label>
+            </value>
+            <value>
+                <fullName>Gift vouchers (Amazon, fine dining restaurants, spa)</fullName>
+                <default>false</default>
+                <label>Gift vouchers (Amazon, fine dining restaurants, spa)</label>
+            </value>
+            <value>
+                <fullName>Sports team jerseys</fullName>
+                <default>false</default>
+                <label>Sports team jerseys</label>
+            </value>
+            <value>
+                <fullName>I do not want to receive physical gifts</fullName>
+                <default>false</default>
+                <label>I do not want to receive physical gifts</label>
+            </value>
+            <value>
+                <fullName>Very unsatisfied</fullName>
+                <default>false</default>
+                <label>Very unsatisfied</label>
+            </value>
+            <value>
+                <fullName>Unsatisfied</fullName>
+                <default>false</default>
+                <label>Unsatisfied</label>
+            </value>
+            <value>
+                <fullName>Neutral</fullName>
+                <default>false</default>
+                <label>Neutral</label>
+            </value>
+            <value>
+                <fullName>Satisfied</fullName>
+                <default>false</default>
+                <label>Satisfied</label>
+            </value>
+            <value>
+                <fullName>Very satisfied</fullName>
+                <default>false</default>
+                <label>Very satisfied</label>
+            </value>
+            <value>
+                <fullName>Weekly deposit bonus (current offer)</fullName>
+                <default>false</default>
+                <label>Weekly deposit bonus (current offer)</label>
+            </value>
+            <value>
+                <fullName>Weekly free reward (current offer)</fullName>
+                <default>false</default>
+                <label>Weekly free reward (current offer)</label>
+            </value>
+            <value>
+                <fullName>Monthly VIP reward (current offer)</fullName>
+                <default>false</default>
+                <label>Monthly VIP reward (current offer)</label>
+            </value>
+            <value>
+                <fullName>Play or bet to get reward</fullName>
+                <default>false</default>
+                <label>Play or bet to get reward</label>
+            </value>
+            <value>
+                <fullName>Deposit to get free bet / free spins</fullName>
+                <default>false</default>
+                <label>Deposit to get free bet / free spins</label>
+            </value>
+            <value>
+                <fullName>VIP exclusive tournament /</fullName>
+                <default>false</default>
+                <label>VIP exclusive tournament /</label>
+            </value>
+            <value>
+                <fullName>Predictor</fullName>
+                <default>false</default>
+                <label>Predictor</label>
+            </value>
+            <value>
+                <fullName>Raffle</fullName>
+                <default>false</default>
+                <label>Raffle</label>
+            </value>
+            <value>
+                <fullName>Fast and competent customer service</fullName>
+                <default>false</default>
+                <label>Fast and competent customer service</label>
+            </value>
+            <value>
+                <fullName>Fast track deposits/withdrawals</fullName>
+                <default>false</default>
+                <label>Fast track deposits/withdrawals</label>
+            </value>
+            <value>
+                <fullName>Personalized rewards &amp; promotions</fullName>
+                <default>false</default>
+                <label>Personalized rewards &amp; promotions</label>
+            </value>
+            <value>
+                <fullName>Invitations to events</fullName>
+                <default>false</default>
+                <label>Invitations to events</label>
+            </value>
+            <value>
+                <fullName>Dedicated account management</fullName>
+                <default>false</default>
+                <label>Dedicated account management</label>
+            </value>
+            <value>
+                <fullName>Occasional Gifts</fullName>
+                <default>false</default>
+                <label>Occasional Gifts</label>
+            </value>
+            <value>
+                <fullName>Local language</fullName>
+                <default>false</default>
+                <label>Local language</label>
+            </value>
+            <value>
+                <fullName>Phone call</fullName>
+                <default>false</default>
+                <label>Phone call</label>
+            </value>
+            <value>
+                <fullName>Email</fullName>
+                <default>false</default>
+                <label>Email</label>
+            </value>
+            <value>
+                <fullName>SMS/Text</fullName>
+                <default>false</default>
+                <label>SMS/Text</label>
+            </value>
+            <value>
+                <fullName>Messaging apps</fullName>
+                <default>false</default>
+                <label>Messaging apps</label>
+            </value>
+            <value>
+                <fullName>Onsite messages</fullName>
+                <default>false</default>
+                <label>Onsite messages</label>
+            </value>
+            <value>
+                <fullName>Speed and methods to deposit/withdraw</fullName>
+                <default>false</default>
+                <label>Speed and methods to deposit/withdraw</label>
+            </value>
+            <value>
+                <fullName>Quality and speed of customer service</fullName>
+                <default>false</default>
+                <label>Quality and speed of customer service</label>
+            </value>
+            <value>
+                <fullName>Rewards &amp; promotions</fullName>
+                <default>false</default>
+                <label>Rewards &amp; promotions</label>
+            </value>
+            <value>
+                <fullName>VIP benefits such as events &amp; gifts</fullName>
+                <default>false</default>
+                <label>VIP benefits such as events &amp; gifts</label>
+            </value>
+            <value>
+                <fullName>Range and quality of games / markets</fullName>
+                <default>false</default>
+                <label>Range and quality of games / markets</label>
+            </value>
+            <value>
+                <fullName>Odds and bet-builder selection</fullName>
+                <default>false</default>
+                <label>Odds and bet-builder selection</label>
+            </value>
+            <value>
+                <fullName>0 – 25%</fullName>
+                <default>false</default>
+                <label>0 – 25%</label>
+            </value>
+            <value>
+                <fullName>25 – 50%</fullName>
+                <default>false</default>
+                <label>25 – 50%</label>
+            </value>
+            <value>
+                <fullName>50 – 75%</fullName>
+                <default>false</default>
+                <label>50 – 75%</label>
+            </value>
+            <value>
+                <fullName>75 - 100%</fullName>
+                <default>false</default>
+                <label>75 - 100%</label>
+            </value>
+            <value>
+                <fullName>Football</fullName>
+                <default>false</default>
+                <label>Football</label>
+            </value>
+            <value>
+                <fullName>Tennis</fullName>
+                <default>false</default>
+                <label>Tennis</label>
+            </value>
+            <value>
+                <fullName>Basketball</fullName>
+                <default>false</default>
+                <label>Basketball</label>
+            </value>
+            <value>
+                <fullName>Ice hockey</fullName>
+                <default>false</default>
+                <label>Ice hockey</label>
+            </value>
+            <value>
+                <fullName>Formula 1 Grand Prix</fullName>
+                <default>false</default>
+                <label>Formula 1 Grand Prix</label>
+            </value>
+            <value>
+                <fullName>Fine dining events</fullName>
+                <default>false</default>
+                <label>Fine dining events</label>
+            </value>
+            <value>
+                <fullName>Music, culture, theatre or VIP show experiences (e.g. Cirque du Soleil)</fullName>
+                <default>false</default>
+                <label>Music, culture, theatre or VIP show experiences (e.g. Cirque du Soleil)</label>
+            </value>
+            <value>
+                <fullName>Hospitality trips and events (e.g. Spa trips, weekend trips, city breaks)</fullName>
+                <default>false</default>
+                <label>Hospitality trips and events (e.g. Spa trips, weekend trips, city breaks)</label>
+            </value>
+            <value>
+                <fullName>Golf trips</fullName>
+                <default>false</default>
+                <label>Golf trips</label>
+            </value>
+            <value>
+                <fullName>Unique experiences (e.g. F1 simulation, hot air-balloon, super cars)</fullName>
+                <default>false</default>
+                <label>Unique experiences (e.g. F1 simulation, hot air-balloon, super cars)</label>
+            </value>
+            <value>
+                <fullName>I do not want to receive invites to events</fullName>
+                <default>false</default>
+                <label>I do not want to receive invites to events</label>
+            </value>
+            <value>
+                <fullName>Casino game selection and exclusive games</fullName>
+                <default>false</default>
+                <label>Casino game selection and exclusive games</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

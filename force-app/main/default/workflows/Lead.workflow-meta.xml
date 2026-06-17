@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <rules>
+        <fullName>BD%3A Contacted - Follow Up 1</fullName>
+        <active>true</active>
+        <criteriaItems>
+            <field>Lead.Status</field>
+            <operation>equals</operation>
+            <value>Contacted</value>
+        </criteriaItems>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+        <workflowTimeTriggers>
+            <actions>
+                <name>Follow_Up_1</name>
+                <type>Task</type>
+            </actions>
+            <timeLength>10</timeLength>
+            <workflowTimeTriggerUnit>Days</workflowTimeTriggerUnit>
+        </workflowTimeTriggers>
+    </rules>
+    <rules>
+        <fullName>BD%3A Contacted - Follow Up 2</fullName>
+        <active>true</active>
+        <criteriaItems>
+            <field>Lead.Status</field>
+            <operation>equals</operation>
+            <value>Contacted - Stage 1</value>
+        </criteriaItems>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+        <workflowTimeTriggers>
+            <actions>
+                <name>REMINDER_Follow_Up_Leads</name>
+                <type>Task</type>
+            </actions>
+            <timeLength>10</timeLength>
+            <workflowTimeTriggerUnit>Days</workflowTimeTriggerUnit>
+        </workflowTimeTriggers>
+    </rules>
+    <rules>
+        <fullName>BD%3A Contacted - Follow Up 3</fullName>
+        <active>true</active>
+        <criteriaItems>
+            <field>Lead.Status</field>
+            <operation>equals</operation>
+            <value>Contacted - Stage 2</value>
+        </criteriaItems>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+        <workflowTimeTriggers>
+            <actions>
+                <name>REMINDER_Follow2_Up_Leads</name>
+                <type>Task</type>
+            </actions>
+            <timeLength>10</timeLength>
+            <workflowTimeTriggerUnit>Days</workflowTimeTriggerUnit>
+        </workflowTimeTriggers>
+    </rules>
+    <rules>
+        <fullName>BD%3A Contacted - Follow Up 4</fullName>
+        <active>true</active>
+        <criteriaItems>
+            <field>Lead.Status</field>
+            <operation>equals</operation>
+            <value>Contacted - Stage 3</value>
+        </criteriaItems>
+        <triggerType>onCreateOrTriggeringUpdate</triggerType>
+        <workflowTimeTriggers>
+            <actions>
+                <name>REMINDER_Follow_Up2_Leads</name>
+                <type>Task</type>
+            </actions>
+            <timeLength>10</timeLength>
+            <workflowTimeTriggerUnit>Days</workflowTimeTriggerUnit>
+        </workflowTimeTriggers>
+    </rules>
+    <tasks>
+        <fullName>Follow_Up_1</fullName>
+        <assignedToType>owner</assignedToType>
+        <description>Reminder: Follow up on contacted leads</description>
+        <dueDateOffset>1</dueDateOffset>
+        <notifyAssignee>true</notifyAssignee>
+        <priority>Normal</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>REMINDER: Follow Up Leads</subject>
+    </tasks>
+    <tasks>
+        <fullName>REMINDER_Follow2_Up_Leads</fullName>
+        <assignedToType>owner</assignedToType>
+        <description>Reminder: Follow up on contacted - stage 2 leads</description>
+        <dueDateOffset>1</dueDateOffset>
+        <notifyAssignee>true</notifyAssignee>
+        <priority>Normal</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>REMINDER: Follow Up Leads</subject>
+    </tasks>
+    <tasks>
+        <fullName>REMINDER_Follow_Up2_Leads</fullName>
+        <assignedToType>owner</assignedToType>
+        <description>Reminder: Follow up on contacted - stage 3 leads</description>
+        <dueDateOffset>1</dueDateOffset>
+        <notifyAssignee>true</notifyAssignee>
+        <priority>Normal</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>REMINDER: Follow Up Leads</subject>
+    </tasks>
+    <tasks>
+        <fullName>REMINDER_Follow_Up_Leads</fullName>
+        <assignedToType>owner</assignedToType>
+        <description>Reminder: Follow up on contacted - stage 1 leads</description>
+        <dueDateOffset>1</dueDateOffset>
+        <notifyAssignee>true</notifyAssignee>
+        <priority>Normal</priority>
+        <protected>false</protected>
+        <status>Open</status>
+        <subject>REMINDER: Follow Up Leads</subject>
+    </tasks>
+</Workflow>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customValue>
+        <fullName>Morning</fullName>
+        <default>false</default>
+        <label>Morning</label>
+    </customValue>
+    <customValue>
+        <fullName>Afternoon</fullName>
+        <default>false</default>
+        <label>Afternoon</label>
+    </customValue>
+    <customValue>
+        <fullName>Evening</fullName>
+        <default>false</default>
+        <label>Evening</label>
+    </customValue>
+    <customValue>
+        <fullName>Night</fullName>
+        <default>false</default>
+        <label>Night</label>
+    </customValue>
+    <masterLabel>Period Of Day</masterLabel>
+    <sorted>false</sorted>
+</GlobalValueSet>

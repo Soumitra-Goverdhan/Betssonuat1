@@ -1,0 +1,29 @@
+<apex:page standardController="MOrder__c" extensions="KAMOrders" >
+    <head>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"/>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.0/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    </head>   
+    <apex:pageBlock title="KAM Orders">
+        <apex:outputPanel id="pending">
+        <apex:pageBlockTable styleClass="table" style="font-size:12px !important;" value="{!pendingOrders}" var="o">
+            <apex:column headerValue="KAM Name" value="{!o.KAM__c}"/>
+            <apex:column headerValue="Customer" value="{!o.Customer__c}"/>
+            <apex:column headerValue="Order Date" value="{!o.CreatedDate}"/>
+            <apex:column headerValue="Total Price" value="€{!o.Total__c}"/>
+            <apex:column headerValue="Reason">
+                <apex:form >
+                    <apex:inputField style="width:50%;" value="{!o.Status_Reason__c}"/>
+                    <apex:commandButton action="{!rejectOrder}" value="Reject" id="reject" style="float:right;" rerender="pending">
+                        <apex:param name="ordId" value="{!o.Id}" assignTo="{!ordId}" />
+                    </apex:commandButton>
+                    <apex:commandButton action="{!approveOrder}" value="Approve" id="approve" style="float:right;" rerender="pending">
+                        <apex:param name="ordId" value="{!o.Id}" assignTo="{!ordId}" />
+                    </apex:commandButton>
+                     <apex:commandButton onclick="window.open('{!URLFOR($Action.MOrder__c.View,o.Id)}');" value="View" id="view" style="float:right;"/> 
+                </apex:form>
+            </apex:column>
+        </apex:pageBlockTable>
+            </apex:outputPanel>
+    </apex:pageBlock>
+</apex:page>

@@ -1,0 +1,57 @@
+<template>
+    <template if:true={showChart}>
+    <!-- Chart -->
+        <div class="chart-container slds-p-around_medium">
+            <!-- Date filters at top-right -->
+            <div class="date-filters slds-grid slds-grid_align-end slds-gutters slds-m-bottom_small">
+                <div class="slds-col">
+                    <lightning-combobox name="segmentSelector" label="Monthly Segment" placeholder="Select Segment" variant="label-hidden" value={selectedSegment} options={segmentOptions} onchange={handleSegmentChange}>
+                    </lightning-combobox>
+                </div>
+                <div class="slds-col">
+                    <lightning-input type="date" label="From Date" value={fromDate} variant="label-hidden"  onchange={handleFromDate} ></lightning-input>
+                </div>
+                <div class="slds-col">
+                    <lightning-input type="date" label="To Date" value={toDate} variant="label-hidden" onchange={handleToDate} ></lightning-input>
+                </div>
+                <div class="slds-col">
+                    <lightning-combobox name="dateFieldSelector" label="Select Date Field to Filter" placeholder="Select a Date Field" variant="label-hidden" value={SelectedDateField} options={dateFieldOptions} onchange={handleDateFieldChange}>   
+                    </lightning-combobox>
+                </div>
+            </div>
+
+            <!-- Chart canvas -->
+            <canvas class="chart-canvas"></canvas>
+        </div>
+        
+        <!-- Table -->
+        <div class="table-container">
+            <div class="table-header">
+                <!-- Show active date range -->
+                <p>Showing data from {fromDate} to {toDate}</p>
+            </div>
+            <table class="summary-table">
+                <thead>
+                    <tr>
+                        <th>Country</th>
+                        <th>Has Competitors</th>
+                        <th>No Competitors</th>
+                        <th>Has Competitors %</th>
+                        <th>Total Count</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <template for:each={tableData} for:item="row">
+                        <tr key={row.country} class={row.rowClass}>
+                            <td>{row.country}</td>
+                            <td>{row.checked}</td>
+                            <td>{row.unchecked}</td>
+                            <td>{row.percentage}%</td>
+                            <td>{row.total}</td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </div>
+    </template>
+</template>
